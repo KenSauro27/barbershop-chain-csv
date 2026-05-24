@@ -1,0 +1,1001 @@
+transaction_id,transaction_date,branch,customer_name,barber_name,service_type,service_duration_mins,waiting_time_mins,service_price_php,payment_method,customer_rating,visit_status
+TXN-00001,2025-12-23,Taguig,Miguel Garcia,Ate Ganda,Beard Trim,17,1,80.0,Maya,4,Completed
+TXN-00002,2025-03-29,Marikina,Kuya Kim Reyes,Ate Claire,Hot Towel Shave,38,29,180.0,Cash,2,Completed
+TXN-00003,2025-02-25,Taguig,Tristan Torres,Kuya Jojo,Shave,23,41,100.0,GCash,2,Completed
+TXN-00004,2025-12-05,Quezon City,Kuya Kim Torres,Ate Ganda,Haircut + Shave,43,18,230.0,Maya,3,Completed
+TXN-00005,2025-11-12,Makati,Miguel Mendoza,Kuya Dodong,Kids Haircut,20,8,120.0,Cash,3,Completed
+TXN-00006,2025-11-08,Marikina,Rex Rivera,Kuya Bong,Hot Towel Shave,31,33,180.0,Cash,1,Completed
+TXN-00007,2025-03-08,Paranaque,Jose Torres,Ate Claire,Shave,15,43,100.0,Cash,1,Completed
+TXN-00008,2025-07-19,Quezon City,Carlo Dela Cruz,Mang Romy,Kids Haircut,16,38,120.0,Cash,3,Completed
+TXN-00009,2025-07-29,Quezon City,Gio Reyes,Kuya Bong,Beard Trim,14,24,80.0,Cash,2,Completed
+TXN-00010,2025-08-27,Paranaque,Renz Ramos,Kuya Boyet,Beard Trim,14,20,80.0,Cash,4,Completed
+TXN-00011,2025-05-03,Mandaluyong,Carlo Dela Cruz,Mang Toto,Hot Towel Shave,37,39,180.0,Maya,2,Completed
+TXN-00012,2025-10-25,Makati,Noel Garcia,Kuya Dodong,Hot Towel Shave,30,43,180.0,Maya,3,Completed
+TXN-00013,2025-06-28,Taguig,Carlo Cruz,Kuya Jojo,Shave,24,17,100.0,GCash,5,Completed
+TXN-00014,2025-09-07,Paranaque,Noel Garcia,Kuya Jojo,Shave,25,15,100.0,Maya,2,No Show
+TXN-00015,2025-02-22,Quezon City,Miguel Ramos,Kuya Bong,Kids Haircut,23,10,120.0,GCash,2,Completed
+TXN-00016,2025-04-30,Taguig,Mark Mendoza,Kuya Dodong,Beard Trim,19,7,80.0,Cash,3,Completed
+TXN-00017,2025-08-15,Quezon City,Tristan Reyes,Kuya Jojo,Shave,21,26,100.0,Maya,4,Completed
+TXN-00018,2025-09-21,Marikina,Rex Reyes,Kuya Boyet,Shave,18,33,100.0,GCash,5,Completed
+TXN-00019,2025-07-03,Marikina,Rex Rivera,Mang Toto,Kids Haircut,17,33,120.0,Maya,3,Completed
+TXN-00020,2025-12-05,Marikina,Tristan Torres,Ate Ganda,Hair Color,60,13,450.0,Maya,1,Walk-out
+TXN-00021,2025-08-27,Makati,Noel Garcia,Kuya Dodong,Hair Color,66,17,450.0,GCash,1,Completed
+TXN-00022,2025-02-22,Makati,Paolo Dela Cruz,Mang Romy,Shave,18,41,100.0,GCash,2,Completed
+TXN-00023,2025-10-27,Taguig,Carlo Rivera,Kuya Bong,Beard Trim,11,23,80.0,Cash,4,Completed
+TXN-00024,2025-12-28,Marikina,Rex Flores,Mang Romy,Shave,24,38,100.0,GCash,1,Completed
+TXN-00025,2025-10-28,Paranaque,Gio Dela Cruz,Ate Ganda,Haircut + Shave,50,34,230.0,Cash,4,Completed
+TXN-00026,2025-06-05,Makati,Noel Reyes,Kuya Jojo,Hair Color,81,20,450.0,Cash,4,Walk-out
+TXN-00027,2025-08-16,Pasig,Carlo Garcia,Mang Toto,Haircut + Shave,46,2,230.0,Cash,3,Completed
+TXN-00028,2025-02-28,Quezon City,Arvin Santos,Kuya Dodong,Haircut + Shave,41,3,230.0,Cash,1,Completed
+TXN-00029,2025-07-28,Taguig,Gio Reyes,Mang Romy,Haircut,25,27,150.0,Maya,5,Completed
+TXN-00030,2025-11-04,Makati,Lando Torres,Ate Claire,Hot Towel Shave,39,10,180.0,Cash,2,Completed
+TXN-00031,2025-06-14,Makati,Juan Ramos,Kuya Bong,Hair Color,63,31,450.0,GCash,2,Completed
+TXN-00032,2025-09-21,Paranaque,Arvin Santos,Mang Romy,Beard Trim,20,9,80.0,Cash,5,Completed
+TXN-00033,2025-05-04,Quezon City,Miguel Torres,Mang Romy,Shave,16,29,100.0,GCash,3,Completed
+TXN-00034,2025-09-23,Pasig,Carlo Cruz,Kuya Boyet,Haircut,28,19,150.0,Maya,1,Completed
+TXN-00035,2025-01-10,Makati,Arvin Garcia,Ate Ganda,Hair Color,78,35,450.0,GCash,3,Completed
+TXN-00036,2025-12-05,Marikina,Lando Cruz,Mang Romy,Shave,17,33,100.0,Cash,2,Completed
+TXN-00037,2025-09-05,Quezon City,Paolo Torres,Kuya Dodong,Shave,21,35,100.0,Maya,3,Completed
+TXN-00038,2025-04-05,Caloocan,Gio Ramos,Kuya Bong,Beard Trim,16,32,80.0,Maya,2,Completed
+TXN-00039,2025-11-28,Quezon City,Juan Torres,Kuya Dodong,Haircut,28,8,150.0,Cash,4,Completed
+TXN-00040,2025-01-22,Makati,Rex Flores,Ate Claire,Kids Haircut,30,25,120.0,Maya,2,No Show
+TXN-00041,2025-12-04,Makati,Arvin Dela Cruz,Ate Ganda,Haircut + Shave,53,21,230.0,GCash,3,Completed
+TXN-00042,2025-10-02,Pasig,Carlo Mendoza,Kuya Boyet,Beard Trim,13,2,80.0,Cash,4,Completed
+TXN-00043,2025-05-06,Mandaluyong,Tristan Mendoza,Kuya Boyet,Shave,18,33,100.0,Cash,3,No Show
+TXN-00044,2025-05-28,Quezon City,Rex Garcia,Ate Ganda,Haircut + Shave,44,12,230.0,Maya,4,Completed
+TXN-00045,2025-08-15,Quezon City,Lando Rivera,Kuya Jojo,Beard Trim,20,20,80.0,GCash,4,Walk-out
+TXN-00046,2025-12-09,Paranaque,Lando Dela Cruz,Kuya Dodong,Shave,25,42,100.0,GCash,3,Completed
+TXN-00047,2025-03-16,Paranaque,Carlo Ramos,Kuya Dodong,Haircut + Shave,48,3,230.0,Cash,5,Completed
+TXN-00048,2025-09-30,Marikina,Kuya Kim Flores,Kuya Jojo,Shave,20,0,100.0,Maya,5,Completed
+TXN-00049,2025-07-23,Quezon City,Renz Dela Cruz,Ate Claire,Beard Trim,18,21,80.0,Maya,5,Completed
+TXN-00050,2025-06-01,Paranaque,Andrei Santos,Mang Toto,Beard Trim,19,39,80.0,Cash,2,Walk-out
+TXN-00051,2025-08-29,Caloocan,Tristan Santos,Mang Toto,Beard Trim,18,22,80.0,Maya,5,Completed
+TXN-00052,2025-08-19,Marikina,Rex Reyes,Mang Romy,Hair Color,85,34,450.0,Maya,2,Walk-out
+TXN-00053,2025-12-09,Marikina,Noel Garcia,Mang Romy,Haircut,35,37,150.0,GCash,2,Completed
+TXN-00054,2025-09-25,Mandaluyong,Rex Rivera,Kuya Jojo,Hair Color,81,42,450.0,GCash,4,Completed
+TXN-00055,2025-01-12,Quezon City,Arvin Mendoza,Kuya Boyet,Beard Trim,15,19,80.0,Cash,3,Completed
+TXN-00056,2025-12-17,Mandaluyong,Juan Ramos,Mang Toto,Shave,18,17,100.0,Maya,2,Completed
+TXN-00057,2025-12-21,Pasig,Rex Ramos,Kuya Jojo,Kids Haircut,27,24,120.0,GCash,4,Completed
+TXN-00058,2025-07-29,Paranaque,Renz Cruz,Ate Ganda,Haircut + Shave,44,29,230.0,GCash,5,Completed
+TXN-00059,2025-04-23,Marikina,Jose Torres,Ate Ganda,Shave,16,23,100.0,Maya,3,Walk-out
+TXN-00060,2025-01-28,Caloocan,Gio Rivera,Kuya Dodong,Haircut + Shave,35,44,230.0,Maya,3,Walk-out
+TXN-00061,2025-06-27,Caloocan,Gio Santos,Ate Claire,Hair Color,85,34,450.0,Cash,3,Walk-out
+TXN-00062,2025-06-18,Pasig,Tristan Cruz,Kuya Jojo,Haircut,27,43,150.0,Cash,1,Completed
+TXN-00063,2025-03-03,Quezon City,Rex Torres,Kuya Jojo,Beard Trim,20,21,80.0,Maya,4,Completed
+TXN-00064,2025-05-04,Mandaluyong,Juan Santos,Kuya Bong,Haircut + Shave,36,24,230.0,GCash,2,Completed
+TXN-00065,2025-07-28,Pasig,Carlo Santos,Mang Romy,Beard Trim,10,42,80.0,Maya,2,Completed
+TXN-00066,2025-08-12,Caloocan,Arvin Cruz,Kuya Jojo,Hot Towel Shave,37,26,180.0,GCash,5,Completed
+TXN-00067,2025-07-13,Caloocan,Tristan Torres,Ate Claire,Kids Haircut,23,29,120.0,Cash,5,Completed
+TXN-00068,2025-12-14,Pasig,Jose Santos,Ate Ganda,Beard Trim,12,35,80.0,Cash,3,Completed
+TXN-00069,2025-08-07,Mandaluyong,Noel Torres,Kuya Boyet,Hair Color,79,10,450.0,GCash,5,Completed
+TXN-00070,2025-06-29,Paranaque,Paolo Rivera,Kuya Boyet,Haircut + Shave,38,18,230.0,Maya,1,No Show
+TXN-00071,2025-09-18,Pasig,Miguel Torres,Mang Toto,Kids Haircut,23,34,120.0,Cash,2,Completed
+TXN-00072,2025-05-14,Taguig,Kuya Kim Garcia,Ate Ganda,Shave,15,5,100.0,Maya,1,Completed
+TXN-00073,2025-11-13,Caloocan,Renz Reyes,Kuya Bong,Hair Color,67,1,450.0,Maya,1,No Show
+TXN-00074,2025-10-13,Quezon City,Andrei Ramos,Kuya Jojo,Shave,20,40,100.0,Maya,5,Completed
+TXN-00075,2025-09-03,Paranaque,Gio Rivera,Kuya Boyet,Hair Color,76,21,450.0,GCash,2,No Show
+TXN-00076,2025-12-01,Caloocan,Arvin Flores,Mang Romy,Haircut,21,26,150.0,GCash,2,Completed
+TXN-00077,2025-07-09,Taguig,Jose Torres,Mang Romy,Haircut + Shave,52,14,230.0,GCash,4,Completed
+TXN-00078,2025-02-06,Makati,Kuya Kim Mendoza,Kuya Bong,Haircut + Shave,43,19,230.0,Cash,5,Completed
+TXN-00079,2025-12-03,Marikina,Carlo Mendoza,Kuya Jojo,Hot Towel Shave,27,40,180.0,Cash,2,Walk-out
+TXN-00080,2025-01-20,Taguig,Lando Torres,Mang Romy,Beard Trim,19,33,80.0,Maya,1,No Show
+TXN-00081,2025-01-14,Caloocan,Tristan Flores,Kuya Bong,Haircut,25,6,150.0,Maya,3,Completed
+TXN-00082,2025-12-01,Taguig,Rex Rivera,Kuya Boyet,Hair Color,68,24,450.0,GCash,1,Completed
+TXN-00083,2025-05-16,Makati,Gio Flores,Kuya Jojo,Haircut,34,1,150.0,Maya,2,Completed
+TXN-00084,2025-02-25,Makati,Andrei Garcia,Kuya Bong,Haircut,35,12,150.0,GCash,2,No Show
+TXN-00085,2025-05-27,Makati,Juan Flores,Mang Romy,Beard Trim,15,4,80.0,GCash,2,Completed
+TXN-00086,2025-12-15,Caloocan,Arvin Rivera,Ate Claire,Kids Haircut,23,31,120.0,GCash,1,Walk-out
+TXN-00087,2025-07-25,Caloocan,Arvin Reyes,Kuya Jojo,Shave,25,2,100.0,Maya,1,Completed
+TXN-00088,2025-04-27,Quezon City,Andrei Santos,Kuya Bong,Beard Trim,17,35,80.0,Maya,4,Completed
+TXN-00089,2025-02-12,Caloocan,Noel Reyes,Mang Romy,Kids Haircut,30,20,120.0,Cash,1,Completed
+TXN-00090,2025-11-02,Makati,Mark Torres,Kuya Boyet,Kids Haircut,28,14,120.0,Cash,2,Completed
+TXN-00091,2025-04-06,Quezon City,Andrei Rivera,Kuya Boyet,Hair Color,72,24,450.0,Cash,3,Completed
+TXN-00092,2025-11-20,Makati,Renz Mendoza,Kuya Bong,Hair Color,66,27,450.0,Cash,4,Completed
+TXN-00093,2025-02-12,Caloocan,Lando Rivera,Mang Romy,Hot Towel Shave,30,22,180.0,GCash,3,Completed
+TXN-00094,2025-01-29,Caloocan,Gio Santos,Kuya Dodong,Hair Color,88,11,450.0,Cash,4,Completed
+TXN-00095,2025-12-05,Marikina,Juan Santos,Ate Claire,Haircut + Shave,40,37,230.0,GCash,2,Walk-out
+TXN-00096,2025-10-27,Mandaluyong,Mark Santos,Kuya Bong,Shave,24,40,100.0,Cash,1,Completed
+TXN-00097,2025-04-15,Makati,Arvin Flores,Mang Toto,Haircut,33,8,150.0,GCash,2,Completed
+TXN-00098,2025-05-27,Quezon City,Tristan Santos,Ate Claire,Haircut + Shave,51,24,230.0,Maya,4,No Show
+TXN-00099,2025-06-25,Taguig,Mark Cruz,Kuya Dodong,Beard Trim,11,41,80.0,GCash,4,Completed
+TXN-00100,2025-05-27,Taguig,Arvin Rivera,Ate Ganda,Kids Haircut,25,37,120.0,Maya,4,Walk-out
+TXN-00101,2025-09-10,Mandaluyong,Kuya Kim Cruz,Mang Toto,Shave,19,44,100.0,GCash,1,Completed
+TXN-00102,2025-04-24,Mandaluyong,Rex Garcia,Kuya Boyet,Hot Towel Shave,31,29,180.0,Cash,2,Completed
+TXN-00103,2025-01-09,Mandaluyong,Juan Reyes,Kuya Bong,Haircut,23,23,150.0,Maya,2,Completed
+TXN-00104,2025-12-10,Taguig,Renz Ramos,Mang Toto,Hair Color,65,19,450.0,Cash,2,Completed
+TXN-00105,2025-04-23,Quezon City,Gio Flores,Ate Ganda,Kids Haircut,16,14,120.0,GCash,5,Completed
+TXN-00106,2025-03-29,Paranaque,Kuya Kim Dela Cruz,Kuya Jojo,Hair Color,83,20,450.0,Maya,4,Completed
+TXN-00107,2025-11-11,Mandaluyong,Arvin Ramos,Ate Claire,Haircut,34,0,150.0,Cash,1,Completed
+TXN-00108,2025-02-26,Caloocan,Noel Garcia,Kuya Dodong,Kids Haircut,28,39,120.0,GCash,2,Completed
+TXN-00109,2025-10-16,Marikina,Arvin Reyes,Mang Toto,Haircut,27,22,150.0,GCash,3,Completed
+TXN-00110,2025-04-28,Paranaque,Carlo Dela Cruz,Kuya Jojo,Shave,18,10,100.0,GCash,5,Completed
+TXN-00111,2025-04-09,Caloocan,Mark Torres,Ate Ganda,Kids Haircut,24,16,120.0,Maya,5,Walk-out
+TXN-00112,2025-01-20,Mandaluyong,Kuya Kim Ramos,Mang Toto,Hot Towel Shave,32,1,180.0,Maya,5,Walk-out
+TXN-00113,2025-12-08,Makati,Rex Ramos,Kuya Jojo,Hair Color,86,3,450.0,GCash,1,No Show
+TXN-00114,2025-04-20,Mandaluyong,Renz Mendoza,Kuya Jojo,Haircut + Shave,39,9,230.0,GCash,1,Completed
+TXN-00115,2025-07-04,Quezon City,Juan Dela Cruz,Kuya Boyet,Haircut + Shave,40,25,230.0,Cash,5,Completed
+TXN-00116,2025-08-26,Marikina,Paolo Dela Cruz,Mang Romy,Hot Towel Shave,33,36,180.0,Cash,5,Completed
+TXN-00117,2025-05-21,Marikina,Lando Torres,Mang Romy,Haircut + Shave,42,1,230.0,Maya,1,Completed
+TXN-00118,2025-02-11,Mandaluyong,Juan Dela Cruz,Kuya Jojo,Haircut + Shave,50,4,230.0,GCash,2,Walk-out
+TXN-00119,2025-07-22,Taguig,Jose Ramos,Kuya Bong,Hair Color,69,15,450.0,Maya,5,Completed
+TXN-00120,2025-03-05,Paranaque,Paolo Reyes,Kuya Jojo,Shave,21,44,100.0,GCash,1,Completed
+TXN-00121,2025-01-13,Pasig,Paolo Mendoza,Kuya Jojo,Kids Haircut,24,2,120.0,Cash,5,Completed
+TXN-00122,2025-04-11,Paranaque,Andrei Mendoza,Kuya Dodong,Beard Trim,12,23,80.0,Cash,2,Completed
+TXN-00123,2025-02-27,Taguig,Arvin Reyes,Ate Ganda,Hot Towel Shave,38,17,180.0,Cash,5,Completed
+TXN-00124,2025-09-11,Makati,Andrei Flores,Mang Romy,Haircut,35,14,150.0,GCash,4,Completed
+TXN-00125,2025-02-04,Taguig,Lando Santos,Kuya Jojo,Haircut + Shave,55,30,230.0,Cash,4,Walk-out
+TXN-00126,2025-07-16,Marikina,Tristan Santos,Kuya Jojo,Hot Towel Shave,29,39,180.0,Maya,3,Completed
+TXN-00127,2025-12-20,Taguig,Andrei Reyes,Mang Toto,Haircut + Shave,40,28,230.0,GCash,4,Completed
+TXN-00128,2025-05-04,Paranaque,Paolo Flores,Ate Ganda,Shave,23,45,100.0,Cash,1,Completed
+TXN-00129,2025-12-16,Paranaque,Tristan Ramos,Kuya Jojo,Hair Color,85,37,450.0,GCash,2,Completed
+TXN-00130,2025-12-22,Makati,Carlo Cruz,Kuya Boyet,Shave,15,32,100.0,Cash,3,Completed
+TXN-00131,2025-01-25,Makati,Kuya Kim Torres,Kuya Bong,Haircut,26,1,150.0,Cash,5,Completed
+TXN-00132,2025-03-24,Quezon City,Carlo Cruz,Ate Claire,Haircut,23,23,150.0,Maya,4,Completed
+TXN-00133,2025-03-11,Caloocan,Gio Dela Cruz,Kuya Bong,Shave,24,27,100.0,Maya,3,Completed
+TXN-00134,2025-09-04,Makati,Lando Reyes,Kuya Boyet,Hot Towel Shave,27,4,180.0,GCash,1,Walk-out
+TXN-00135,2025-10-23,Pasig,Tristan Torres,Kuya Boyet,Kids Haircut,15,8,120.0,Maya,1,Completed
+TXN-00136,2025-04-12,Quezon City,Juan Santos,Mang Toto,Shave,15,12,100.0,GCash,4,Walk-out
+TXN-00137,2025-08-20,Paranaque,Jose Flores,Kuya Dodong,Haircut,20,20,150.0,GCash,2,No Show
+TXN-00138,2025-01-09,Caloocan,Rex Reyes,Kuya Bong,Haircut,27,20,150.0,Maya,1,Completed
+TXN-00139,2025-01-26,Mandaluyong,Andrei Santos,Kuya Boyet,Shave,16,23,100.0,Maya,3,Completed
+TXN-00140,2025-01-15,Pasig,Gio Rivera,Mang Toto,Haircut + Shave,40,17,230.0,Cash,4,Completed
+TXN-00141,2025-02-11,Paranaque,Kuya Kim Reyes,Kuya Jojo,Beard Trim,16,35,80.0,GCash,5,Walk-out
+TXN-00142,2025-01-03,Mandaluyong,Mark Ramos,Ate Claire,Hair Color,81,44,450.0,Maya,5,Completed
+TXN-00143,2025-02-26,Quezon City,Juan Garcia,Ate Ganda,Haircut,24,5,150.0,Cash,3,Completed
+TXN-00144,2025-08-07,Paranaque,Gio Torres,Ate Ganda,Hot Towel Shave,39,12,180.0,GCash,2,Completed
+TXN-00145,2025-12-30,Caloocan,Mark Mendoza,Kuya Jojo,Kids Haircut,18,14,120.0,Cash,2,Completed
+TXN-00146,2025-12-23,Marikina,Miguel Santos,Ate Claire,Haircut,33,10,150.0,Cash,2,Completed
+TXN-00147,2025-04-21,Paranaque,Carlo Santos,Kuya Boyet,Haircut + Shave,53,30,230.0,GCash,4,Completed
+TXN-00148,2025-04-19,Paranaque,Paolo Garcia,Ate Claire,Kids Haircut,22,15,120.0,Maya,4,Completed
+TXN-00149,2025-10-15,Caloocan,Renz Flores,Mang Romy,Shave,22,28,100.0,GCash,5,Completed
+TXN-00150,2025-01-05,Paranaque,Jose Garcia,Kuya Bong,Hair Color,76,32,450.0,Cash,2,Completed
+TXN-00151,2025-04-15,Caloocan,Noel Rivera,Ate Ganda,Shave,17,5,100.0,Maya,5,Completed
+TXN-00152,2025-12-14,Paranaque,Andrei Cruz,Kuya Boyet,Hair Color,83,44,450.0,Maya,5,Completed
+TXN-00153,2025-04-15,Caloocan,Lando Garcia,Kuya Bong,Kids Haircut,18,16,120.0,Cash,5,Completed
+TXN-00154,2025-12-01,Pasig,Noel Santos,Mang Romy,Beard Trim,17,6,80.0,GCash,3,Completed
+TXN-00155,2025-02-04,Pasig,Gio Santos,Kuya Jojo,Hair Color,69,29,450.0,Cash,2,No Show
+TXN-00156,2025-07-27,Paranaque,Noel Reyes,Kuya Boyet,Haircut + Shave,41,42,230.0,Cash,4,Walk-out
+TXN-00157,2025-03-02,Paranaque,Tristan Garcia,Kuya Dodong,Haircut + Shave,52,26,230.0,Cash,2,Walk-out
+TXN-00158,2025-10-05,Makati,Arvin Garcia,Kuya Boyet,Beard Trim,19,33,80.0,GCash,3,Completed
+TXN-00159,2025-09-02,Mandaluyong,Juan Dela Cruz,Ate Ganda,Hot Towel Shave,26,41,180.0,GCash,4,No Show
+TXN-00160,2025-10-23,Pasig,Rex Ramos,Kuya Dodong,Beard Trim,11,28,80.0,GCash,3,Completed
+TXN-00161,2025-09-02,Makati,Tristan Ramos,Ate Ganda,Beard Trim,14,35,80.0,Cash,5,Completed
+TXN-00162,2025-05-19,Quezon City,Rex Garcia,Ate Claire,Kids Haircut,24,34,120.0,Maya,4,Completed
+TXN-00163,2025-08-23,Taguig,Renz Garcia,Mang Toto,Shave,20,16,100.0,Maya,4,Completed
+TXN-00164,2025-10-04,Paranaque,Andrei Reyes,Kuya Jojo,Kids Haircut,28,18,120.0,Maya,1,Completed
+TXN-00165,2025-08-31,Mandaluyong,Juan Santos,Kuya Dodong,Hot Towel Shave,34,39,180.0,Maya,3,Completed
+TXN-00166,2025-06-07,Makati,Jose Ramos,Kuya Boyet,Haircut,30,0,150.0,GCash,2,Walk-out
+TXN-00167,2025-07-04,Paranaque,Rex Garcia,Kuya Dodong,Haircut,29,10,150.0,Cash,4,Completed
+TXN-00168,2025-09-23,Marikina,Juan Garcia,Ate Claire,Haircut + Shave,44,11,230.0,GCash,2,Completed
+TXN-00169,2025-09-15,Makati,Mark Mendoza,Mang Toto,Beard Trim,18,45,80.0,GCash,1,Walk-out
+TXN-00170,2025-07-30,Pasig,Renz Santos,Mang Romy,Haircut,25,42,150.0,Maya,3,Completed
+TXN-00171,2025-06-08,Mandaluyong,Juan Santos,Mang Romy,Haircut + Shave,45,37,230.0,Cash,2,Completed
+TXN-00172,2025-07-27,Pasig,Juan Reyes,Mang Romy,Hair Color,84,43,450.0,Maya,2,Completed
+TXN-00173,2025-02-13,Pasig,Juan Reyes,Kuya Jojo,Hair Color,62,33,450.0,Cash,5,Completed
+TXN-00174,2025-12-01,Taguig,Tristan Rivera,Kuya Bong,Hair Color,70,27,450.0,GCash,1,Completed
+TXN-00175,2025-01-27,Taguig,Arvin Ramos,Kuya Jojo,Shave,15,1,100.0,Cash,1,Completed
+TXN-00176,2025-03-26,Makati,Kuya Kim Mendoza,Ate Ganda,Haircut + Shave,50,2,230.0,Maya,5,Completed
+TXN-00177,2025-04-23,Quezon City,Juan Reyes,Kuya Boyet,Beard Trim,16,10,80.0,GCash,2,Completed
+TXN-00178,2025-10-01,Paranaque,Miguel Santos,Kuya Boyet,Kids Haircut,16,0,120.0,GCash,5,Walk-out
+TXN-00179,2025-02-16,Taguig,Jose Santos,Mang Romy,Beard Trim,11,27,80.0,GCash,2,Completed
+TXN-00180,2025-01-19,Marikina,Juan Reyes,Ate Ganda,Beard Trim,20,17,80.0,GCash,4,Walk-out
+TXN-00181,2025-01-11,Makati,Miguel Flores,Kuya Dodong,Hot Towel Shave,28,16,180.0,GCash,5,Completed
+TXN-00182,2025-01-07,Mandaluyong,Noel Dela Cruz,Kuya Dodong,Kids Haircut,30,21,120.0,GCash,2,Walk-out
+TXN-00183,2025-10-05,Caloocan,Carlo Rivera,Kuya Dodong,Hair Color,89,13,450.0,Cash,3,Completed
+TXN-00184,2025-02-24,Quezon City,Paolo Cruz,Kuya Dodong,Kids Haircut,26,28,120.0,Maya,3,Completed
+TXN-00185,2025-10-09,Makati,Andrei Ramos,Kuya Jojo,Haircut,30,23,150.0,GCash,2,Completed
+TXN-00186,2025-05-05,Paranaque,Renz Dela Cruz,Ate Ganda,Haircut,22,18,150.0,GCash,2,Completed
+TXN-00187,2025-09-28,Paranaque,Lando Santos,Kuya Dodong,Shave,23,3,100.0,GCash,3,Completed
+TXN-00188,2025-02-26,Quezon City,Tristan Santos,Ate Claire,Shave,15,19,100.0,Maya,4,Completed
+TXN-00189,2025-02-28,Paranaque,Kuya Kim Garcia,Kuya Dodong,Kids Haircut,30,40,120.0,Cash,3,Completed
+TXN-00190,2025-02-03,Makati,Kuya Kim Flores,Kuya Jojo,Kids Haircut,19,24,120.0,Maya,2,Completed
+TXN-00191,2025-10-30,Paranaque,Arvin Reyes,Mang Toto,Haircut + Shave,51,31,230.0,GCash,2,Completed
+TXN-00192,2025-03-17,Taguig,Paolo Mendoza,Ate Ganda,Hot Towel Shave,32,39,180.0,Cash,3,Completed
+TXN-00193,2025-12-03,Mandaluyong,Miguel Cruz,Kuya Dodong,Hair Color,87,25,450.0,Cash,4,Walk-out
+TXN-00194,2025-07-18,Pasig,Kuya Kim Flores,Mang Toto,Hair Color,79,27,450.0,GCash,1,Walk-out
+TXN-00195,2025-04-22,Taguig,Andrei Reyes,Mang Romy,Hair Color,85,24,450.0,Cash,5,Completed
+TXN-00196,2025-05-26,Quezon City,Andrei Garcia,Kuya Jojo,Beard Trim,19,0,80.0,Maya,2,No Show
+TXN-00197,2025-10-21,Mandaluyong,Tristan Santos,Ate Ganda,Hair Color,84,23,450.0,Maya,2,Walk-out
+TXN-00198,2025-06-11,Paranaque,Lando Ramos,Ate Claire,Shave,25,14,100.0,Maya,3,Completed
+TXN-00199,2025-05-12,Makati,Renz Mendoza,Kuya Dodong,Kids Haircut,21,24,120.0,GCash,5,Completed
+TXN-00200,2025-08-03,Mandaluyong,Renz Torres,Kuya Jojo,Haircut + Shave,45,45,230.0,Cash,3,Completed
+TXN-00201,2025-09-21,Mandaluyong,Carlo Flores,Ate Claire,Hot Towel Shave,33,42,180.0,Maya,2,Completed
+TXN-00202,2025-10-03,Mandaluyong,Gio Ramos,Ate Claire,Hot Towel Shave,27,30,180.0,Maya,4,Completed
+TXN-00203,2025-03-12,Paranaque,Tristan Torres,Mang Romy,Shave,19,43,100.0,Cash,1,Completed
+TXN-00204,2025-05-27,Paranaque,Arvin Garcia,Ate Claire,Kids Haircut,16,8,120.0,GCash,3,Completed
+TXN-00205,2025-10-19,Mandaluyong,Paolo Ramos,Kuya Bong,Beard Trim,13,2,80.0,GCash,4,Completed
+TXN-00206,2025-09-09,Pasig,Mark Garcia,Kuya Jojo,Shave,23,16,100.0,Maya,4,Completed
+TXN-00207,2025-07-13,Taguig,Rex Garcia,Mang Romy,Hair Color,71,4,450.0,Cash,1,Completed
+TXN-00208,2025-09-15,Paranaque,Kuya Kim Reyes,Mang Toto,Shave,19,0,100.0,Maya,5,Completed
+TXN-00209,2025-02-05,Marikina,Renz Rivera,Mang Toto,Shave,24,15,100.0,Maya,3,Walk-out
+TXN-00210,2025-02-09,Paranaque,Tristan Flores,Kuya Dodong,Hair Color,66,0,450.0,GCash,5,Completed
+TXN-00211,2025-05-11,Quezon City,Juan Rivera,Kuya Boyet,Beard Trim,13,29,80.0,GCash,2,Completed
+TXN-00212,2025-06-11,Marikina,Kuya Kim Ramos,Kuya Dodong,Hair Color,61,35,450.0,Maya,5,No Show
+TXN-00213,2025-12-28,Mandaluyong,Arvin Garcia,Kuya Dodong,Haircut,26,14,150.0,GCash,5,Completed
+TXN-00214,2025-02-17,Paranaque,Rex Reyes,Kuya Boyet,Shave,16,43,100.0,GCash,2,Completed
+TXN-00215,2025-10-19,Taguig,Paolo Santos,Kuya Boyet,Shave,22,12,100.0,Cash,2,Completed
+TXN-00216,2025-06-22,Pasig,Mark Rivera,Ate Claire,Haircut + Shave,50,15,230.0,Maya,5,Completed
+TXN-00217,2025-09-17,Taguig,Kuya Kim Reyes,Mang Romy,Haircut,29,19,150.0,Maya,4,Completed
+TXN-00218,2025-04-30,Caloocan,Tristan Cruz,Kuya Bong,Hot Towel Shave,28,23,180.0,GCash,3,Walk-out
+TXN-00219,2025-12-31,Makati,Gio Reyes,Kuya Jojo,Hair Color,76,4,450.0,Cash,4,Completed
+TXN-00220,2025-06-05,Taguig,Miguel Cruz,Kuya Boyet,Hair Color,68,23,450.0,Cash,2,Completed
+TXN-00221,2025-06-03,Paranaque,Paolo Torres,Ate Claire,Hair Color,84,2,450.0,Cash,3,Completed
+TXN-00222,2025-08-07,Mandaluyong,Gio Flores,Kuya Boyet,Hair Color,68,9,450.0,Maya,5,Completed
+TXN-00223,2025-01-26,Marikina,Kuya Kim Ramos,Kuya Boyet,Hot Towel Shave,30,39,180.0,GCash,4,Completed
+TXN-00224,2025-12-18,Mandaluyong,Andrei Dela Cruz,Kuya Boyet,Beard Trim,18,18,80.0,Cash,1,Walk-out
+TXN-00225,2025-06-09,Makati,Andrei Mendoza,Kuya Jojo,Beard Trim,16,45,80.0,GCash,2,Completed
+TXN-00226,2025-04-26,Caloocan,Jose Reyes,Ate Claire,Hair Color,83,25,450.0,Cash,4,Completed
+TXN-00227,2025-07-06,Caloocan,Mark Garcia,Ate Claire,Kids Haircut,25,12,120.0,GCash,3,No Show
+TXN-00228,2025-08-15,Pasig,Kuya Kim Santos,Mang Romy,Hair Color,81,45,450.0,GCash,2,Walk-out
+TXN-00229,2025-05-19,Marikina,Juan Rivera,Ate Ganda,Hot Towel Shave,34,1,180.0,Cash,5,Completed
+TXN-00230,2025-12-31,Pasig,Noel Garcia,Kuya Dodong,Beard Trim,19,38,80.0,GCash,1,Walk-out
+TXN-00231,2025-05-15,Caloocan,Tristan Ramos,Mang Romy,Haircut,22,38,150.0,Maya,4,Walk-out
+TXN-00232,2025-10-02,Caloocan,Jose Garcia,Kuya Dodong,Beard Trim,11,40,80.0,GCash,5,Completed
+TXN-00233,2025-06-09,Mandaluyong,Paolo Santos,Mang Romy,Hot Towel Shave,26,5,180.0,Maya,5,Completed
+TXN-00234,2025-08-15,Makati,Jose Ramos,Mang Romy,Hot Towel Shave,28,12,180.0,Maya,2,Completed
+TXN-00235,2025-09-08,Taguig,Rex Reyes,Kuya Dodong,Hair Color,68,27,450.0,Cash,3,Completed
+TXN-00236,2025-05-02,Quezon City,Jose Reyes,Kuya Jojo,Hot Towel Shave,31,20,180.0,Cash,1,Completed
+TXN-00237,2025-11-26,Makati,Paolo Dela Cruz,Ate Claire,Beard Trim,18,33,80.0,Maya,1,Walk-out
+TXN-00238,2025-05-22,Makati,Jose Dela Cruz,Kuya Bong,Beard Trim,12,21,80.0,Cash,3,Completed
+TXN-00239,2025-03-09,Makati,Miguel Dela Cruz,Kuya Jojo,Beard Trim,12,38,80.0,GCash,4,Completed
+TXN-00240,2025-01-10,Mandaluyong,Kuya Kim Mendoza,Mang Romy,Hot Towel Shave,27,33,180.0,GCash,5,Completed
+TXN-00241,2025-09-14,Makati,Kuya Kim Santos,Mang Romy,Haircut + Shave,50,16,230.0,Cash,3,Completed
+TXN-00242,2025-03-10,Quezon City,Tristan Reyes,Ate Claire,Haircut + Shave,35,4,230.0,Maya,1,Completed
+TXN-00243,2025-01-15,Taguig,Andrei Dela Cruz,Kuya Jojo,Beard Trim,15,45,80.0,GCash,3,Completed
+TXN-00244,2025-03-29,Marikina,Juan Flores,Kuya Jojo,Hot Towel Shave,39,3,180.0,Maya,2,Completed
+TXN-00245,2025-03-08,Caloocan,Andrei Rivera,Ate Ganda,Hot Towel Shave,26,12,180.0,Cash,1,Completed
+TXN-00246,2025-10-03,Marikina,Juan Cruz,Kuya Bong,Hot Towel Shave,28,16,180.0,Cash,2,Completed
+TXN-00247,2025-08-07,Makati,Rex Torres,Kuya Jojo,Haircut,32,0,150.0,Maya,5,No Show
+TXN-00248,2025-01-05,Makati,Juan Reyes,Ate Ganda,Kids Haircut,29,14,120.0,GCash,1,Completed
+TXN-00249,2025-06-24,Makati,Miguel Reyes,Kuya Dodong,Haircut,24,41,150.0,Maya,3,Completed
+TXN-00250,2025-08-16,Marikina,Noel Flores,Kuya Boyet,Hair Color,63,10,450.0,Cash,4,Completed
+TXN-00251,2025-09-07,Paranaque,Renz Torres,Kuya Bong,Beard Trim,20,41,80.0,GCash,3,Completed
+TXN-00252,2025-05-07,Mandaluyong,Andrei Garcia,Mang Toto,Kids Haircut,19,20,120.0,GCash,3,No Show
+TXN-00253,2025-02-05,Makati,Gio Cruz,Kuya Dodong,Haircut + Shave,46,33,230.0,GCash,5,No Show
+TXN-00254,2025-11-04,Caloocan,Juan Reyes,Mang Toto,Beard Trim,12,42,80.0,GCash,3,Completed
+TXN-00255,2025-07-01,Makati,Miguel Santos,Kuya Jojo,Beard Trim,17,12,80.0,GCash,5,Completed
+TXN-00256,2025-10-23,Caloocan,Kuya Kim Ramos,Mang Toto,Hot Towel Shave,37,3,180.0,GCash,3,Completed
+TXN-00257,2025-11-16,Mandaluyong,Tristan Torres,Kuya Bong,Haircut + Shave,37,40,230.0,Cash,1,Completed
+TXN-00258,2025-08-10,Pasig,Lando Cruz,Ate Claire,Hot Towel Shave,30,13,180.0,GCash,1,Completed
+TXN-00259,2025-12-29,Makati,Mark Mendoza,Ate Ganda,Haircut + Shave,45,45,230.0,GCash,1,Completed
+TXN-00260,2025-04-17,Quezon City,Andrei Mendoza,Ate Claire,Haircut,35,34,150.0,Cash,1,Completed
+TXN-00261,2025-01-15,Makati,Gio Reyes,Kuya Jojo,Shave,25,42,100.0,GCash,4,Completed
+TXN-00262,2025-08-01,Marikina,Arvin Santos,Ate Ganda,Hot Towel Shave,34,30,180.0,Cash,2,Completed
+TXN-00263,2025-11-16,Quezon City,Noel Flores,Ate Claire,Hot Towel Shave,29,7,180.0,Cash,2,Walk-out
+TXN-00264,2025-11-07,Marikina,Kuya Kim Reyes,Mang Romy,Hot Towel Shave,33,21,180.0,GCash,2,Completed
+TXN-00265,2025-06-27,Pasig,Carlo Flores,Mang Romy,Beard Trim,20,20,80.0,Cash,3,Completed
+TXN-00266,2025-01-01,Mandaluyong,Paolo Ramos,Kuya Jojo,Beard Trim,14,31,80.0,Cash,5,Completed
+TXN-00267,2025-06-07,Taguig,Noel Flores,Kuya Jojo,Hair Color,90,44,450.0,Maya,1,Completed
+TXN-00268,2025-04-17,Marikina,Lando Garcia,Ate Claire,Kids Haircut,25,15,120.0,GCash,4,Completed
+TXN-00269,2025-09-26,Mandaluyong,Paolo Ramos,Mang Romy,Haircut + Shave,37,6,230.0,Cash,2,Completed
+TXN-00270,2025-11-24,Marikina,Mark Dela Cruz,Ate Claire,Beard Trim,16,0,80.0,GCash,4,Completed
+TXN-00271,2025-08-02,Mandaluyong,Renz Torres,Kuya Boyet,Beard Trim,19,0,80.0,Maya,4,Completed
+TXN-00272,2025-03-03,Pasig,Gio Garcia,Ate Claire,Hair Color,63,27,450.0,Maya,2,Completed
+TXN-00273,2025-12-27,Mandaluyong,Andrei Cruz,Ate Ganda,Hair Color,60,37,450.0,Maya,5,Completed
+TXN-00274,2025-12-26,Quezon City,Renz Ramos,Kuya Jojo,Beard Trim,10,36,80.0,GCash,3,Completed
+TXN-00275,2025-11-15,Mandaluyong,Miguel Torres,Kuya Jojo,Beard Trim,19,23,80.0,Cash,1,Walk-out
+TXN-00276,2025-03-31,Pasig,Rex Rivera,Kuya Jojo,Hot Towel Shave,28,17,180.0,GCash,1,Completed
+TXN-00277,2025-05-08,Paranaque,Arvin Santos,Mang Romy,Haircut,29,1,150.0,GCash,4,Walk-out
+TXN-00278,2025-09-25,Taguig,Jose Garcia,Ate Claire,Kids Haircut,20,17,120.0,Cash,1,Completed
+TXN-00279,2025-02-05,Taguig,Tristan Cruz,Mang Toto,Hot Towel Shave,32,37,180.0,Cash,5,No Show
+TXN-00280,2025-04-26,Pasig,Andrei Flores,Mang Romy,Shave,15,15,100.0,Cash,4,Completed
+TXN-00281,2025-07-24,Marikina,Miguel Cruz,Mang Toto,Hair Color,82,26,450.0,Cash,4,Completed
+TXN-00282,2025-12-21,Mandaluyong,Noel Flores,Kuya Boyet,Kids Haircut,22,10,120.0,Maya,1,Completed
+TXN-00283,2025-10-25,Mandaluyong,Andrei Flores,Kuya Jojo,Shave,24,12,100.0,Cash,5,Walk-out
+TXN-00284,2025-10-25,Taguig,Mark Cruz,Kuya Bong,Beard Trim,20,38,80.0,Maya,4,Walk-out
+TXN-00285,2025-04-14,Makati,Renz Ramos,Kuya Boyet,Beard Trim,14,36,80.0,Maya,4,Walk-out
+TXN-00286,2025-12-04,Paranaque,Noel Reyes,Kuya Bong,Kids Haircut,19,35,120.0,Maya,3,Completed
+TXN-00287,2025-10-26,Taguig,Mark Garcia,Kuya Bong,Shave,17,6,100.0,GCash,4,Completed
+TXN-00288,2025-05-28,Pasig,Andrei Garcia,Kuya Boyet,Beard Trim,18,16,80.0,Maya,5,Completed
+TXN-00289,2025-03-15,Mandaluyong,Jose Torres,Kuya Bong,Haircut + Shave,49,18,230.0,Maya,4,Completed
+TXN-00290,2025-12-30,Taguig,Paolo Torres,Mang Romy,Hot Towel Shave,36,43,180.0,Maya,2,Walk-out
+TXN-00291,2025-08-12,Marikina,Andrei Reyes,Ate Claire,Beard Trim,10,10,80.0,GCash,5,Walk-out
+TXN-00292,2025-05-24,Pasig,Arvin Flores,Kuya Boyet,Shave,17,0,100.0,Maya,2,Completed
+TXN-00293,2025-11-12,Mandaluyong,Tristan Mendoza,Ate Ganda,Hair Color,86,26,450.0,Maya,4,Completed
+TXN-00294,2025-12-22,Taguig,Andrei Reyes,Mang Toto,Haircut + Shave,54,36,230.0,Maya,3,Completed
+TXN-00295,2025-12-06,Taguig,Andrei Torres,Mang Romy,Shave,23,35,100.0,Maya,1,Completed
+TXN-00296,2025-08-14,Marikina,Juan Santos,Kuya Bong,Hair Color,60,39,450.0,Cash,2,Completed
+TXN-00297,2025-06-30,Taguig,Arvin Reyes,Mang Toto,Haircut,33,22,150.0,Cash,4,Walk-out
+TXN-00298,2025-06-13,Paranaque,Kuya Kim Rivera,Kuya Dodong,Beard Trim,11,10,80.0,GCash,4,Completed
+TXN-00299,2025-06-14,Mandaluyong,Noel Cruz,Kuya Dodong,Haircut,34,5,150.0,Maya,5,Completed
+TXN-00300,2025-06-01,Paranaque,Arvin Flores,Kuya Boyet,Hot Towel Shave,34,37,180.0,Maya,1,Walk-out
+TXN-00301,2025-10-11,Quezon City,Rex Mendoza,Kuya Boyet,Beard Trim,19,20,80.0,Maya,4,Completed
+TXN-00302,2025-08-14,Pasig,Gio Garcia,Mang Toto,Hot Towel Shave,36,40,180.0,Maya,2,No Show
+TXN-00303,2025-03-15,Taguig,Paolo Torres,Ate Ganda,Haircut + Shave,48,6,230.0,Maya,3,Completed
+TXN-00304,2025-08-02,Pasig,Noel Garcia,Kuya Jojo,Kids Haircut,24,17,120.0,Maya,1,Completed
+TXN-00305,2025-01-04,Marikina,Renz Dela Cruz,Mang Toto,Haircut + Shave,43,1,230.0,Cash,4,Completed
+TXN-00306,2025-05-04,Pasig,Kuya Kim Torres,Ate Claire,Shave,21,3,100.0,Maya,5,Completed
+TXN-00307,2025-02-09,Pasig,Miguel Santos,Kuya Boyet,Shave,15,0,100.0,Maya,5,Completed
+TXN-00308,2025-01-29,Makati,Tristan Mendoza,Kuya Jojo,Hot Towel Shave,30,27,180.0,Maya,2,Completed
+TXN-00309,2025-08-12,Taguig,Juan Torres,Kuya Dodong,Shave,15,31,100.0,Cash,4,Completed
+TXN-00310,2025-10-21,Caloocan,Rex Ramos,Mang Romy,Haircut,22,26,150.0,Cash,3,Completed
+TXN-00311,2025-02-04,Quezon City,Lando Santos,Mang Romy,Hot Towel Shave,31,36,180.0,Maya,3,Completed
+TXN-00312,2025-12-11,Makati,Andrei Cruz,Kuya Bong,Shave,22,39,100.0,Maya,4,Walk-out
+TXN-00313,2025-02-24,Paranaque,Gio Rivera,Kuya Dodong,Haircut,26,30,150.0,GCash,3,Completed
+TXN-00314,2025-02-14,Makati,Mark Mendoza,Mang Toto,Shave,21,24,100.0,Cash,1,Completed
+TXN-00315,2025-07-13,Caloocan,Paolo Reyes,Kuya Dodong,Haircut + Shave,49,40,230.0,Maya,1,Completed
+TXN-00316,2025-05-01,Marikina,Renz Reyes,Mang Toto,Shave,20,0,100.0,Cash,1,Completed
+TXN-00317,2025-03-11,Makati,Carlo Garcia,Ate Ganda,Haircut + Shave,40,43,230.0,GCash,4,No Show
+TXN-00318,2025-07-18,Makati,Renz Santos,Kuya Bong,Shave,15,32,100.0,GCash,3,Completed
+TXN-00319,2025-01-22,Mandaluyong,Miguel Torres,Kuya Dodong,Beard Trim,18,6,80.0,GCash,1,Completed
+TXN-00320,2025-11-06,Caloocan,Rex Garcia,Ate Claire,Hot Towel Shave,35,5,180.0,Maya,3,Completed
+TXN-00321,2025-03-08,Quezon City,Miguel Dela Cruz,Kuya Dodong,Hair Color,64,35,450.0,GCash,5,No Show
+TXN-00322,2025-03-10,Paranaque,Renz Dela Cruz,Mang Toto,Haircut + Shave,52,5,230.0,GCash,1,Completed
+TXN-00323,2025-09-15,Mandaluyong,Noel Garcia,Kuya Dodong,Hot Towel Shave,40,37,180.0,Cash,3,Completed
+TXN-00324,2025-09-01,Marikina,Miguel Flores,Kuya Boyet,Shave,25,44,100.0,GCash,1,Completed
+TXN-00325,2025-05-31,Taguig,Tristan Dela Cruz,Mang Toto,Beard Trim,10,37,80.0,Maya,5,Completed
+TXN-00326,2025-12-07,Taguig,Mark Torres,Mang Romy,Kids Haircut,21,31,120.0,Maya,3,Completed
+TXN-00327,2025-06-25,Makati,Paolo Ramos,Ate Ganda,Hot Towel Shave,33,5,180.0,GCash,3,No Show
+TXN-00328,2025-01-24,Taguig,Rex Garcia,Kuya Boyet,Haircut,24,6,150.0,Maya,2,Completed
+TXN-00329,2025-08-12,Mandaluyong,Arvin Torres,Kuya Jojo,Haircut,28,39,150.0,GCash,1,Completed
+TXN-00330,2025-08-22,Caloocan,Miguel Torres,Kuya Boyet,Haircut,25,27,150.0,GCash,3,Completed
+TXN-00331,2025-02-06,Pasig,Rex Reyes,Mang Romy,Hair Color,78,26,450.0,Cash,5,Completed
+TXN-00332,2025-01-12,Taguig,Rex Dela Cruz,Ate Ganda,Kids Haircut,20,21,120.0,Maya,3,Completed
+TXN-00333,2025-11-12,Paranaque,Kuya Kim Garcia,Ate Ganda,Shave,17,20,100.0,Maya,3,Walk-out
+TXN-00334,2025-01-16,Taguig,Kuya Kim Santos,Kuya Jojo,Hot Towel Shave,39,24,180.0,Cash,4,Walk-out
+TXN-00335,2025-11-16,Marikina,Tristan Cruz,Ate Ganda,Haircut,29,7,150.0,Cash,2,Completed
+TXN-00336,2025-11-02,Paranaque,Kuya Kim Garcia,Ate Claire,Haircut + Shave,54,34,230.0,Maya,5,Walk-out
+TXN-00337,2025-11-11,Makati,Juan Mendoza,Kuya Bong,Hair Color,76,28,450.0,GCash,3,Completed
+TXN-00338,2025-12-24,Caloocan,Renz Rivera,Mang Romy,Hot Towel Shave,25,29,180.0,Maya,3,Completed
+TXN-00339,2025-06-18,Taguig,Noel Cruz,Mang Romy,Hot Towel Shave,34,14,180.0,GCash,2,Completed
+TXN-00340,2025-09-24,Mandaluyong,Jose Santos,Mang Toto,Hair Color,67,0,450.0,Maya,3,Walk-out
+TXN-00341,2025-07-11,Taguig,Noel Flores,Kuya Jojo,Haircut,27,34,150.0,GCash,3,Completed
+TXN-00342,2025-07-23,Caloocan,Mark Santos,Kuya Jojo,Haircut,34,31,150.0,Cash,1,Completed
+TXN-00343,2025-03-06,Marikina,Jose Cruz,Kuya Boyet,Shave,17,33,100.0,Maya,5,Completed
+TXN-00344,2025-09-06,Caloocan,Paolo Mendoza,Mang Toto,Hot Towel Shave,36,23,180.0,Maya,5,Completed
+TXN-00345,2025-01-14,Marikina,Juan Cruz,Kuya Boyet,Beard Trim,20,42,80.0,Maya,4,Walk-out
+TXN-00346,2025-10-19,Quezon City,Paolo Reyes,Kuya Bong,Haircut,34,17,150.0,Cash,3,Completed
+TXN-00347,2025-03-03,Caloocan,Carlo Cruz,Mang Romy,Shave,21,41,100.0,GCash,2,Completed
+TXN-00348,2025-04-19,Marikina,Noel Ramos,Mang Romy,Haircut,30,28,150.0,Cash,1,Walk-out
+TXN-00349,2025-07-04,Quezon City,Carlo Mendoza,Kuya Jojo,Kids Haircut,17,44,120.0,Maya,5,Completed
+TXN-00350,2025-03-16,Marikina,Renz Garcia,Kuya Jojo,Haircut,25,10,150.0,GCash,1,Completed
+TXN-00351,2025-03-23,Paranaque,Arvin Dela Cruz,Mang Toto,Beard Trim,14,12,80.0,Maya,1,Completed
+TXN-00352,2025-06-28,Taguig,Jose Santos,Kuya Jojo,Haircut,23,10,150.0,Maya,4,Completed
+TXN-00353,2025-08-28,Mandaluyong,Rex Santos,Mang Romy,Haircut,29,27,150.0,Maya,5,Walk-out
+TXN-00354,2025-05-28,Mandaluyong,Gio Garcia,Ate Claire,Hair Color,72,28,450.0,Cash,3,Completed
+TXN-00355,2025-12-28,Paranaque,Rex Torres,Kuya Dodong,Hot Towel Shave,29,15,180.0,GCash,2,No Show
+TXN-00356,2025-03-03,Caloocan,Arvin Torres,Ate Claire,Kids Haircut,27,1,120.0,Cash,5,Completed
+TXN-00357,2025-10-24,Quezon City,Arvin Ramos,Mang Toto,Shave,25,0,100.0,GCash,4,No Show
+TXN-00358,2025-11-24,Mandaluyong,Andrei Torres,Kuya Dodong,Haircut,30,41,150.0,Maya,1,Completed
+TXN-00359,2025-04-03,Paranaque,Noel Flores,Kuya Boyet,Haircut + Shave,50,8,230.0,Maya,3,Walk-out
+TXN-00360,2025-07-30,Taguig,Renz Flores,Mang Toto,Hair Color,79,27,450.0,GCash,1,Completed
+TXN-00361,2025-12-13,Marikina,Miguel Flores,Kuya Jojo,Haircut + Shave,40,14,230.0,GCash,1,Completed
+TXN-00362,2025-06-21,Taguig,Tristan Mendoza,Kuya Boyet,Beard Trim,13,38,80.0,Cash,3,Completed
+TXN-00363,2025-06-19,Taguig,Andrei Rivera,Kuya Boyet,Hair Color,79,26,450.0,Cash,5,Completed
+TXN-00364,2025-03-30,Quezon City,Mark Mendoza,Kuya Dodong,Beard Trim,18,2,80.0,Maya,1,Completed
+TXN-00365,2025-03-01,Makati,Paolo Reyes,Kuya Bong,Shave,20,1,100.0,Maya,5,Completed
+TXN-00366,2025-09-02,Pasig,Renz Mendoza,Mang Toto,Haircut,33,11,150.0,Maya,2,Walk-out
+TXN-00367,2025-03-08,Marikina,Juan Ramos,Kuya Bong,Haircut + Shave,52,44,230.0,GCash,5,Completed
+TXN-00368,2025-07-25,Caloocan,Carlo Garcia,Kuya Jojo,Haircut,21,18,150.0,GCash,5,Completed
+TXN-00369,2025-07-04,Caloocan,Mark Rivera,Mang Toto,Haircut + Shave,41,6,230.0,Maya,2,Completed
+TXN-00370,2025-11-02,Paranaque,Mark Dela Cruz,Mang Toto,Haircut,35,7,150.0,Maya,2,No Show
+TXN-00371,2025-04-11,Quezon City,Renz Rivera,Kuya Dodong,Shave,22,17,100.0,Cash,4,Completed
+TXN-00372,2025-01-13,Mandaluyong,Carlo Rivera,Mang Toto,Haircut,22,26,150.0,Maya,4,No Show
+TXN-00373,2025-07-05,Quezon City,Renz Reyes,Kuya Boyet,Beard Trim,20,17,80.0,Cash,1,Completed
+TXN-00374,2025-01-22,Mandaluyong,Kuya Kim Rivera,Kuya Boyet,Kids Haircut,17,19,120.0,GCash,1,Completed
+TXN-00375,2025-10-07,Quezon City,Renz Ramos,Ate Claire,Hot Towel Shave,35,18,180.0,GCash,3,Walk-out
+TXN-00376,2025-03-06,Pasig,Renz Reyes,Ate Claire,Beard Trim,13,42,80.0,GCash,2,Completed
+TXN-00377,2025-03-24,Pasig,Mark Ramos,Kuya Boyet,Hot Towel Shave,31,22,180.0,Cash,2,Completed
+TXN-00378,2025-07-07,Taguig,Andrei Mendoza,Kuya Jojo,Hair Color,62,35,450.0,Maya,3,Walk-out
+TXN-00379,2025-11-18,Marikina,Kuya Kim Flores,Mang Romy,Hot Towel Shave,39,8,180.0,Cash,1,Completed
+TXN-00380,2025-02-28,Quezon City,Kuya Kim Mendoza,Kuya Boyet,Hot Towel Shave,25,4,180.0,Cash,4,Completed
+TXN-00381,2025-01-29,Caloocan,Miguel Santos,Kuya Dodong,Haircut + Shave,54,14,230.0,Maya,4,No Show
+TXN-00382,2025-08-18,Taguig,Andrei Ramos,Kuya Boyet,Hair Color,72,16,450.0,Maya,3,Completed
+TXN-00383,2025-08-07,Makati,Mark Reyes,Kuya Dodong,Hair Color,62,5,450.0,GCash,5,Completed
+TXN-00384,2025-08-16,Paranaque,Rex Garcia,Kuya Boyet,Kids Haircut,24,23,120.0,Maya,2,No Show
+TXN-00385,2025-10-31,Caloocan,Noel Santos,Kuya Jojo,Hair Color,69,45,450.0,GCash,3,Completed
+TXN-00386,2025-05-10,Mandaluyong,Andrei Mendoza,Mang Romy,Haircut,29,2,150.0,GCash,1,Completed
+TXN-00387,2025-02-21,Paranaque,Juan Rivera,Kuya Jojo,Kids Haircut,29,33,120.0,GCash,3,Walk-out
+TXN-00388,2025-09-02,Caloocan,Arvin Reyes,Kuya Boyet,Haircut + Shave,53,17,230.0,GCash,4,Completed
+TXN-00389,2025-12-14,Makati,Miguel Rivera,Kuya Bong,Kids Haircut,29,28,120.0,GCash,4,Completed
+TXN-00390,2025-04-21,Caloocan,Noel Garcia,Kuya Boyet,Shave,21,16,100.0,GCash,4,Completed
+TXN-00391,2025-07-06,Quezon City,Mark Rivera,Kuya Jojo,Kids Haircut,30,39,120.0,Cash,2,No Show
+TXN-00392,2025-06-23,Caloocan,Kuya Kim Santos,Mang Toto,Kids Haircut,27,34,120.0,Maya,4,Completed
+TXN-00393,2025-12-18,Caloocan,Andrei Ramos,Kuya Bong,Hot Towel Shave,33,27,180.0,GCash,5,Walk-out
+TXN-00394,2025-03-11,Marikina,Carlo Mendoza,Kuya Bong,Haircut,33,25,150.0,Maya,5,Completed
+TXN-00395,2025-03-28,Makati,Renz Flores,Kuya Jojo,Hot Towel Shave,35,31,180.0,Maya,4,Completed
+TXN-00396,2025-05-14,Mandaluyong,Juan Torres,Ate Ganda,Hot Towel Shave,29,44,180.0,Maya,1,Completed
+TXN-00397,2025-04-25,Marikina,Renz Reyes,Mang Romy,Shave,25,10,100.0,Cash,3,No Show
+TXN-00398,2025-07-12,Marikina,Carlo Mendoza,Ate Ganda,Haircut + Shave,35,42,230.0,Maya,2,Completed
+TXN-00399,2025-07-13,Paranaque,Renz Cruz,Kuya Dodong,Kids Haircut,25,0,120.0,Maya,4,No Show
+TXN-00400,2025-07-18,Makati,Miguel Ramos,Ate Ganda,Kids Haircut,20,6,120.0,Maya,5,No Show
+TXN-00401,2025-05-18,Makati,Rex Mendoza,Kuya Dodong,Kids Haircut,25,21,120.0,GCash,3,Completed
+TXN-00402,2025-11-06,Caloocan,Carlo Reyes,Kuya Jojo,Haircut + Shave,41,30,230.0,Maya,1,Completed
+TXN-00403,2025-10-15,Caloocan,Mark Mendoza,Kuya Dodong,Kids Haircut,18,24,120.0,Cash,4,Completed
+TXN-00404,2025-08-12,Mandaluyong,Kuya Kim Reyes,Mang Romy,Hot Towel Shave,29,43,180.0,Cash,5,Completed
+TXN-00405,2025-06-27,Caloocan,Tristan Garcia,Ate Ganda,Kids Haircut,18,37,120.0,Maya,3,Completed
+TXN-00406,2025-05-10,Pasig,Carlo Flores,Kuya Bong,Haircut,25,3,150.0,GCash,5,Completed
+TXN-00407,2025-07-25,Marikina,Gio Ramos,Kuya Bong,Kids Haircut,28,6,120.0,Maya,2,Completed
+TXN-00408,2025-04-15,Mandaluyong,Jose Torres,Ate Ganda,Hair Color,66,30,450.0,GCash,5,Walk-out
+TXN-00409,2025-09-28,Makati,Rex Rivera,Kuya Boyet,Beard Trim,10,29,80.0,GCash,1,Completed
+TXN-00410,2025-02-27,Paranaque,Mark Ramos,Kuya Boyet,Kids Haircut,22,21,120.0,Maya,1,Completed
+TXN-00411,2025-11-28,Paranaque,Lando Ramos,Kuya Jojo,Kids Haircut,19,15,120.0,GCash,5,Completed
+TXN-00412,2025-10-04,Makati,Carlo Dela Cruz,Ate Claire,Shave,16,17,100.0,GCash,1,Completed
+TXN-00413,2025-12-12,Marikina,Miguel Cruz,Kuya Dodong,Haircut,32,24,150.0,GCash,3,Completed
+TXN-00414,2025-05-10,Paranaque,Lando Mendoza,Kuya Jojo,Haircut,35,41,150.0,Maya,5,Completed
+TXN-00415,2025-05-10,Paranaque,Miguel Santos,Kuya Boyet,Haircut + Shave,39,41,230.0,Cash,3,Completed
+TXN-00416,2025-10-23,Marikina,Kuya Kim Garcia,Kuya Boyet,Kids Haircut,30,42,120.0,Cash,2,Completed
+TXN-00417,2025-03-02,Quezon City,Mark Rivera,Kuya Boyet,Haircut + Shave,49,11,230.0,Cash,5,Completed
+TXN-00418,2025-03-27,Paranaque,Gio Dela Cruz,Kuya Boyet,Hot Towel Shave,26,9,180.0,Maya,2,Completed
+TXN-00419,2025-03-21,Paranaque,Gio Reyes,Kuya Boyet,Shave,22,41,100.0,Maya,2,Completed
+TXN-00420,2025-06-15,Paranaque,Juan Flores,Mang Toto,Haircut,29,16,150.0,Cash,1,Walk-out
+TXN-00421,2025-07-02,Caloocan,Gio Ramos,Mang Toto,Hot Towel Shave,37,30,180.0,Maya,5,Completed
+TXN-00422,2025-03-06,Taguig,Lando Rivera,Kuya Bong,Beard Trim,15,37,80.0,Maya,1,Completed
+TXN-00423,2025-07-24,Marikina,Paolo Cruz,Kuya Dodong,Kids Haircut,18,6,120.0,Cash,2,Completed
+TXN-00424,2025-01-27,Quezon City,Carlo Ramos,Kuya Boyet,Hair Color,84,28,450.0,Cash,5,No Show
+TXN-00425,2025-12-24,Makati,Carlo Torres,Mang Romy,Hair Color,68,22,450.0,Maya,2,Walk-out
+TXN-00426,2025-03-07,Caloocan,Carlo Reyes,Kuya Jojo,Beard Trim,19,6,80.0,GCash,2,Walk-out
+TXN-00427,2025-04-25,Mandaluyong,Jose Ramos,Mang Toto,Haircut + Shave,48,16,230.0,Cash,1,Walk-out
+TXN-00428,2025-04-13,Makati,Kuya Kim Cruz,Kuya Jojo,Beard Trim,18,23,80.0,Maya,4,Completed
+TXN-00429,2025-04-12,Quezon City,Arvin Rivera,Mang Romy,Haircut + Shave,36,39,230.0,Cash,1,Completed
+TXN-00430,2025-11-18,Caloocan,Noel Torres,Kuya Jojo,Beard Trim,15,16,80.0,Maya,5,Completed
+TXN-00431,2025-06-05,Quezon City,Gio Torres,Kuya Dodong,Shave,18,45,100.0,GCash,1,Completed
+TXN-00432,2025-04-07,Caloocan,Kuya Kim Reyes,Ate Claire,Haircut + Shave,52,44,230.0,GCash,5,Walk-out
+TXN-00433,2025-03-25,Makati,Gio Torres,Mang Toto,Haircut + Shave,42,14,230.0,Maya,5,Completed
+TXN-00434,2025-01-19,Paranaque,Noel Dela Cruz,Mang Toto,Kids Haircut,22,24,120.0,Maya,4,Completed
+TXN-00435,2025-12-03,Pasig,Rex Dela Cruz,Kuya Jojo,Hair Color,79,26,450.0,Cash,1,Completed
+TXN-00436,2025-08-11,Pasig,Renz Ramos,Kuya Bong,Kids Haircut,22,12,120.0,GCash,4,Completed
+TXN-00437,2025-09-05,Makati,Arvin Ramos,Kuya Jojo,Haircut,34,20,150.0,GCash,3,Walk-out
+TXN-00438,2025-12-19,Mandaluyong,Renz Flores,Ate Claire,Haircut,28,29,150.0,GCash,4,Completed
+TXN-00439,2025-04-28,Caloocan,Mark Rivera,Mang Toto,Kids Haircut,28,40,120.0,Maya,3,Completed
+TXN-00440,2025-09-26,Paranaque,Kuya Kim Ramos,Kuya Jojo,Hair Color,81,4,450.0,Cash,1,No Show
+TXN-00441,2025-03-18,Makati,Gio Torres,Mang Toto,Haircut,29,28,150.0,Maya,2,Completed
+TXN-00442,2025-06-28,Mandaluyong,Carlo Dela Cruz,Kuya Dodong,Haircut + Shave,55,7,230.0,GCash,5,No Show
+TXN-00443,2025-07-10,Pasig,Andrei Cruz,Kuya Boyet,Hot Towel Shave,29,20,180.0,Cash,1,Completed
+TXN-00444,2025-09-21,Caloocan,Juan Mendoza,Kuya Dodong,Hot Towel Shave,39,29,180.0,Cash,2,No Show
+TXN-00445,2025-01-03,Mandaluyong,Renz Dela Cruz,Ate Ganda,Kids Haircut,26,9,120.0,Maya,5,Completed
+TXN-00446,2025-07-26,Pasig,Mark Torres,Ate Claire,Beard Trim,15,10,80.0,Cash,3,Completed
+TXN-00447,2025-04-06,Mandaluyong,Andrei Garcia,Ate Ganda,Haircut + Shave,45,16,230.0,GCash,4,Walk-out
+TXN-00448,2025-03-02,Paranaque,Noel Rivera,Kuya Bong,Kids Haircut,28,29,120.0,Maya,1,Completed
+TXN-00449,2025-11-17,Makati,Kuya Kim Mendoza,Kuya Boyet,Haircut,24,36,150.0,Cash,3,No Show
+TXN-00450,2025-07-24,Makati,Carlo Flores,Ate Claire,Kids Haircut,24,21,120.0,Cash,4,Completed
+TXN-00451,2025-09-28,Taguig,Carlo Cruz,Mang Toto,Haircut,30,3,150.0,Maya,3,Completed
+TXN-00452,2025-05-20,Taguig,Tristan Ramos,Ate Claire,Hot Towel Shave,25,41,180.0,GCash,3,Completed
+TXN-00453,2025-08-06,Paranaque,Paolo Dela Cruz,Ate Claire,Kids Haircut,15,29,120.0,Cash,3,Completed
+TXN-00454,2025-01-24,Marikina,Juan Reyes,Ate Claire,Haircut,33,2,150.0,GCash,1,Completed
+TXN-00455,2025-12-14,Marikina,Renz Mendoza,Kuya Dodong,Shave,19,44,100.0,Cash,4,Completed
+TXN-00456,2025-07-17,Mandaluyong,Kuya Kim Cruz,Ate Claire,Haircut + Shave,49,44,230.0,GCash,4,Completed
+TXN-00457,2025-08-15,Taguig,Paolo Flores,Kuya Bong,Hair Color,88,19,450.0,Maya,1,Completed
+TXN-00458,2025-10-29,Pasig,Jose Ramos,Ate Claire,Shave,18,15,100.0,Maya,4,Completed
+TXN-00459,2025-03-30,Mandaluyong,Miguel Cruz,Ate Ganda,Beard Trim,10,0,80.0,GCash,5,Completed
+TXN-00460,2025-08-27,Taguig,Mark Garcia,Kuya Bong,Shave,17,21,100.0,GCash,2,Completed
+TXN-00461,2025-10-15,Paranaque,Paolo Flores,Mang Toto,Kids Haircut,21,22,120.0,Cash,1,No Show
+TXN-00462,2025-08-24,Taguig,Rex Santos,Mang Toto,Hair Color,63,18,450.0,Cash,4,Completed
+TXN-00463,2025-12-03,Marikina,Lando Cruz,Kuya Jojo,Kids Haircut,24,36,120.0,GCash,4,Completed
+TXN-00464,2025-02-02,Quezon City,Renz Rivera,Kuya Bong,Kids Haircut,16,41,120.0,Cash,3,Completed
+TXN-00465,2025-07-01,Pasig,Jose Santos,Ate Claire,Haircut,34,42,150.0,Cash,3,Completed
+TXN-00466,2025-11-04,Marikina,Arvin Torres,Mang Toto,Haircut,27,36,150.0,Maya,4,Completed
+TXN-00467,2025-02-23,Taguig,Gio Torres,Kuya Boyet,Hot Towel Shave,34,4,180.0,Cash,3,Completed
+TXN-00468,2025-05-18,Mandaluyong,Mark Garcia,Mang Toto,Kids Haircut,24,9,120.0,GCash,1,No Show
+TXN-00469,2025-04-02,Quezon City,Carlo Dela Cruz,Kuya Dodong,Haircut,29,7,150.0,GCash,3,Completed
+TXN-00470,2025-03-29,Mandaluyong,Andrei Torres,Kuya Boyet,Haircut + Shave,43,19,230.0,Maya,2,Completed
+TXN-00471,2025-01-05,Quezon City,Arvin Santos,Ate Claire,Kids Haircut,18,36,120.0,Maya,5,Completed
+TXN-00472,2025-04-17,Marikina,Juan Dela Cruz,Kuya Boyet,Haircut + Shave,54,17,230.0,Cash,3,Completed
+TXN-00473,2025-02-15,Quezon City,Renz Torres,Kuya Dodong,Haircut + Shave,45,26,230.0,Cash,4,Walk-out
+TXN-00474,2025-06-19,Taguig,Rex Cruz,Ate Ganda,Haircut + Shave,44,32,230.0,GCash,4,Completed
+TXN-00475,2025-06-16,Quezon City,Mark Cruz,Ate Claire,Hot Towel Shave,33,16,180.0,Maya,3,Walk-out
+TXN-00476,2025-03-18,Marikina,Juan Dela Cruz,Ate Claire,Kids Haircut,17,29,120.0,GCash,5,Completed
+TXN-00477,2025-03-25,Paranaque,Tristan Reyes,Mang Romy,Haircut,33,15,150.0,GCash,2,Walk-out
+TXN-00478,2025-12-26,Makati,Renz Cruz,Kuya Bong,Haircut,25,43,150.0,Cash,3,No Show
+TXN-00479,2025-04-30,Paranaque,Juan Cruz,Ate Ganda,Hair Color,62,32,450.0,Cash,5,Completed
+TXN-00480,2025-02-21,Paranaque,Miguel Ramos,Kuya Dodong,Haircut + Shave,35,17,230.0,Cash,1,Completed
+TXN-00481,2025-10-28,Paranaque,Kuya Kim Torres,Ate Ganda,Haircut,24,5,150.0,Maya,3,Completed
+TXN-00482,2025-12-23,Mandaluyong,Renz Flores,Kuya Dodong,Hot Towel Shave,32,16,180.0,Maya,1,Completed
+TXN-00483,2025-08-23,Caloocan,Andrei Cruz,Ate Ganda,Hot Towel Shave,39,7,180.0,Cash,1,Walk-out
+TXN-00484,2025-05-29,Pasig,Rex Flores,Kuya Boyet,Shave,25,24,100.0,GCash,1,Completed
+TXN-00485,2025-06-04,Makati,Andrei Dela Cruz,Kuya Jojo,Hot Towel Shave,33,7,180.0,Cash,4,No Show
+TXN-00486,2025-10-22,Taguig,Gio Rivera,Kuya Dodong,Hot Towel Shave,25,13,180.0,Cash,5,Completed
+TXN-00487,2025-02-26,Taguig,Mark Reyes,Kuya Boyet,Hair Color,82,25,450.0,Maya,2,Completed
+TXN-00488,2025-09-09,Taguig,Noel Torres,Kuya Dodong,Haircut,35,32,150.0,Cash,3,No Show
+TXN-00489,2025-10-13,Marikina,Renz Ramos,Kuya Boyet,Hot Towel Shave,34,8,180.0,Cash,3,Completed
+TXN-00490,2025-10-12,Caloocan,Kuya Kim Cruz,Kuya Bong,Haircut,29,44,150.0,Maya,2,Completed
+TXN-00491,2025-03-22,Pasig,Paolo Santos,Ate Ganda,Hot Towel Shave,34,20,180.0,Cash,5,Completed
+TXN-00492,2025-12-14,Quezon City,Arvin Garcia,Kuya Jojo,Kids Haircut,26,14,120.0,Cash,5,Completed
+TXN-00493,2025-01-24,Pasig,Juan Cruz,Kuya Jojo,Haircut,24,40,150.0,Cash,1,Walk-out
+TXN-00494,2025-06-18,Paranaque,Miguel Ramos,Kuya Jojo,Hair Color,65,3,450.0,Maya,2,Completed
+TXN-00495,2025-03-27,Taguig,Jose Mendoza,Mang Toto,Hair Color,75,17,450.0,GCash,5,Walk-out
+TXN-00496,2025-03-17,Quezon City,Rex Cruz,Kuya Dodong,Kids Haircut,19,25,120.0,GCash,3,Walk-out
+TXN-00497,2025-01-08,Taguig,Arvin Dela Cruz,Kuya Bong,Beard Trim,20,6,80.0,Maya,3,Completed
+TXN-00498,2025-06-05,Paranaque,Kuya Kim Santos,Kuya Dodong,Kids Haircut,26,17,120.0,Cash,3,Completed
+TXN-00499,2025-11-24,Makati,Juan Ramos,Ate Claire,Hair Color,64,18,450.0,Maya,3,Completed
+TXN-00500,2025-04-27,Paranaque,Paolo Mendoza,Ate Ganda,Hot Towel Shave,26,19,180.0,Cash,5,Completed
+TXN-00501,2025-07-15,Mandaluyong,Arvin Dela Cruz,Kuya Boyet,Haircut + Shave,55,4,230.0,Cash,4,Completed
+TXN-00502,2025-08-04,Quezon City,Tristan Torres,Mang Toto,Shave,17,24,100.0,Cash,3,Walk-out
+TXN-00503,2025-12-01,Paranaque,Mark Reyes,Mang Romy,Haircut + Shave,54,30,230.0,Maya,3,Completed
+TXN-00504,2025-09-08,Caloocan,Juan Torres,Ate Claire,Shave,24,3,100.0,Maya,5,Walk-out
+TXN-00505,2025-06-05,Pasig,Mark Garcia,Kuya Dodong,Beard Trim,11,8,80.0,Cash,5,No Show
+TXN-00506,2025-02-18,Paranaque,Paolo Rivera,Mang Toto,Hot Towel Shave,25,4,180.0,Maya,2,Completed
+TXN-00507,2025-12-19,Pasig,Mark Cruz,Kuya Jojo,Kids Haircut,17,29,120.0,Cash,5,Completed
+TXN-00508,2025-10-24,Marikina,Rex Rivera,Kuya Bong,Hair Color,88,0,450.0,Cash,3,Completed
+TXN-00509,2025-05-13,Pasig,Rex Reyes,Mang Romy,Shave,19,11,100.0,GCash,2,Completed
+TXN-00510,2025-12-16,Paranaque,Tristan Reyes,Kuya Jojo,Kids Haircut,27,15,120.0,GCash,4,Completed
+TXN-00511,2025-05-03,Taguig,Carlo Flores,Kuya Bong,Shave,24,30,100.0,Cash,5,Completed
+TXN-00512,2025-01-18,Quezon City,Mark Rivera,Ate Ganda,Haircut + Shave,36,29,230.0,Cash,3,Walk-out
+TXN-00513,2025-11-03,Caloocan,Miguel Garcia,Kuya Bong,Hot Towel Shave,33,23,180.0,Maya,4,Completed
+TXN-00514,2025-12-28,Marikina,Renz Santos,Kuya Boyet,Beard Trim,12,5,80.0,Maya,4,No Show
+TXN-00515,2025-06-10,Taguig,Gio Garcia,Ate Ganda,Kids Haircut,19,38,120.0,Cash,3,Walk-out
+TXN-00516,2025-06-05,Taguig,Renz Cruz,Ate Claire,Haircut + Shave,52,39,230.0,GCash,3,Completed
+TXN-00517,2025-08-21,Pasig,Juan Cruz,Ate Ganda,Kids Haircut,23,12,120.0,GCash,5,Completed
+TXN-00518,2025-03-24,Quezon City,Gio Santos,Kuya Dodong,Hair Color,86,35,450.0,Cash,2,Completed
+TXN-00519,2025-08-12,Caloocan,Miguel Mendoza,Mang Romy,Shave,17,45,100.0,Maya,1,Walk-out
+TXN-00520,2025-08-24,Makati,Noel Santos,Kuya Jojo,Beard Trim,10,43,80.0,Cash,4,Completed
+TXN-00521,2025-12-09,Quezon City,Arvin Dela Cruz,Kuya Dodong,Hair Color,86,21,450.0,Cash,4,Completed
+TXN-00522,2025-04-06,Marikina,Tristan Garcia,Mang Toto,Hair Color,60,24,450.0,GCash,2,Completed
+TXN-00523,2025-08-30,Paranaque,Gio Mendoza,Ate Claire,Haircut,25,22,150.0,Cash,1,Completed
+TXN-00524,2025-05-12,Taguig,Arvin Rivera,Ate Claire,Hair Color,85,29,450.0,GCash,5,Completed
+TXN-00525,2025-09-19,Pasig,Paolo Flores,Mang Romy,Kids Haircut,25,44,120.0,GCash,5,Completed
+TXN-00526,2025-09-01,Makati,Jose Ramos,Mang Romy,Shave,21,30,100.0,GCash,3,Walk-out
+TXN-00527,2025-10-27,Paranaque,Arvin Dela Cruz,Mang Romy,Haircut,30,36,150.0,Maya,2,No Show
+TXN-00528,2025-01-15,Taguig,Andrei Cruz,Kuya Jojo,Beard Trim,11,15,80.0,GCash,5,No Show
+TXN-00529,2025-05-17,Makati,Noel Cruz,Ate Ganda,Hair Color,60,7,450.0,Maya,5,Completed
+TXN-00530,2025-06-20,Taguig,Renz Dela Cruz,Ate Ganda,Haircut,23,2,150.0,Maya,3,No Show
+TXN-00531,2025-07-22,Mandaluyong,Jose Torres,Ate Ganda,Beard Trim,19,19,80.0,Cash,5,Completed
+TXN-00532,2025-05-02,Paranaque,Gio Reyes,Kuya Boyet,Kids Haircut,23,32,120.0,Cash,4,Completed
+TXN-00533,2025-06-24,Mandaluyong,Rex Torres,Kuya Bong,Kids Haircut,30,6,120.0,Cash,5,Walk-out
+TXN-00534,2025-07-17,Paranaque,Lando Rivera,Ate Claire,Haircut,21,2,150.0,Maya,5,Completed
+TXN-00535,2025-12-21,Marikina,Renz Torres,Kuya Boyet,Hot Towel Shave,36,29,180.0,Maya,3,Completed
+TXN-00536,2025-12-03,Mandaluyong,Jose Cruz,Mang Romy,Hot Towel Shave,39,29,180.0,GCash,5,Walk-out
+TXN-00537,2025-07-23,Quezon City,Miguel Rivera,Kuya Jojo,Shave,15,33,100.0,GCash,4,Completed
+TXN-00538,2025-03-15,Taguig,Carlo Reyes,Kuya Bong,Haircut + Shave,45,12,230.0,Maya,4,Completed
+TXN-00539,2025-04-24,Pasig,Andrei Rivera,Kuya Boyet,Hot Towel Shave,39,10,180.0,GCash,3,Completed
+TXN-00540,2025-11-05,Paranaque,Andrei Santos,Ate Ganda,Kids Haircut,19,22,120.0,GCash,3,Walk-out
+TXN-00541,2025-09-13,Taguig,Juan Rivera,Kuya Boyet,Kids Haircut,30,26,120.0,Maya,2,Completed
+TXN-00542,2025-07-27,Quezon City,Tristan Rivera,Ate Claire,Hot Towel Shave,25,0,180.0,GCash,5,Completed
+TXN-00543,2025-03-25,Quezon City,Mark Garcia,Mang Romy,Hair Color,87,39,450.0,Maya,3,Walk-out
+TXN-00544,2025-09-17,Quezon City,Gio Cruz,Kuya Dodong,Hot Towel Shave,38,6,180.0,Cash,4,Completed
+TXN-00545,2025-11-11,Pasig,Lando Torres,Ate Claire,Hot Towel Shave,32,25,180.0,Maya,3,Completed
+TXN-00546,2025-09-14,Mandaluyong,Andrei Santos,Kuya Jojo,Kids Haircut,19,28,120.0,Maya,3,Completed
+TXN-00547,2025-10-19,Mandaluyong,Rex Rivera,Kuya Dodong,Kids Haircut,23,23,120.0,GCash,2,Completed
+TXN-00548,2025-08-28,Paranaque,Paolo Reyes,Kuya Dodong,Hair Color,65,27,450.0,Cash,4,Completed
+TXN-00549,2025-09-11,Quezon City,Tristan Cruz,Kuya Boyet,Shave,22,23,100.0,Maya,5,Completed
+TXN-00550,2025-01-22,Makati,Renz Garcia,Kuya Bong,Shave,24,40,100.0,Maya,5,Completed
+TXN-00551,2025-04-23,Mandaluyong,Carlo Santos,Ate Claire,Haircut,33,12,150.0,GCash,2,Completed
+TXN-00552,2025-10-20,Quezon City,Miguel Mendoza,Kuya Jojo,Haircut + Shave,49,15,230.0,Maya,5,Walk-out
+TXN-00553,2025-06-16,Taguig,Carlo Dela Cruz,Ate Claire,Haircut,26,24,150.0,GCash,3,Completed
+TXN-00554,2025-09-25,Paranaque,Kuya Kim Flores,Ate Ganda,Hot Towel Shave,29,9,180.0,GCash,2,Completed
+TXN-00555,2025-08-15,Marikina,Arvin Mendoza,Ate Claire,Haircut,21,26,150.0,GCash,3,Completed
+TXN-00556,2025-12-21,Makati,Juan Garcia,Mang Romy,Hot Towel Shave,34,42,180.0,GCash,3,Completed
+TXN-00557,2025-12-28,Taguig,Miguel Flores,Kuya Dodong,Haircut + Shave,51,22,230.0,Maya,5,Completed
+TXN-00558,2025-09-11,Makati,Miguel Rivera,Mang Toto,Kids Haircut,26,26,120.0,Maya,4,Completed
+TXN-00559,2025-11-29,Quezon City,Kuya Kim Mendoza,Kuya Jojo,Haircut + Shave,44,22,230.0,GCash,2,Completed
+TXN-00560,2025-08-29,Pasig,Arvin Santos,Mang Toto,Kids Haircut,24,17,120.0,Maya,3,Walk-out
+TXN-00561,2025-09-11,Mandaluyong,Jose Ramos,Ate Ganda,Hot Towel Shave,31,41,180.0,Cash,3,Walk-out
+TXN-00562,2025-03-28,Taguig,Mark Torres,Kuya Jojo,Hair Color,60,18,450.0,Maya,5,Completed
+TXN-00563,2025-05-02,Quezon City,Juan Reyes,Mang Romy,Kids Haircut,15,42,120.0,Maya,5,Walk-out
+TXN-00564,2025-10-07,Taguig,Rex Garcia,Kuya Jojo,Hot Towel Shave,34,4,180.0,GCash,2,Completed
+TXN-00565,2025-05-06,Quezon City,Miguel Rivera,Mang Romy,Hair Color,83,33,450.0,Maya,5,Walk-out
+TXN-00566,2025-12-28,Marikina,Noel Santos,Mang Romy,Beard Trim,14,26,80.0,Maya,5,Completed
+TXN-00567,2025-02-03,Taguig,Miguel Rivera,Kuya Bong,Haircut,27,20,150.0,Cash,3,Completed
+TXN-00568,2025-03-19,Mandaluyong,Juan Dela Cruz,Kuya Bong,Beard Trim,18,44,80.0,Maya,5,Completed
+TXN-00569,2025-07-08,Taguig,Renz Rivera,Mang Toto,Hair Color,84,40,450.0,Cash,3,Walk-out
+TXN-00570,2025-06-16,Taguig,Paolo Torres,Ate Ganda,Kids Haircut,23,37,120.0,GCash,1,Completed
+TXN-00571,2025-05-11,Makati,Noel Reyes,Mang Toto,Haircut + Shave,47,27,230.0,Maya,1,Completed
+TXN-00572,2025-02-13,Pasig,Carlo Dela Cruz,Ate Claire,Hair Color,64,24,450.0,Maya,1,Completed
+TXN-00573,2025-02-25,Paranaque,Andrei Ramos,Mang Toto,Haircut + Shave,36,33,230.0,Maya,1,Completed
+TXN-00574,2025-12-21,Paranaque,Jose Santos,Mang Romy,Haircut,21,42,150.0,GCash,4,Completed
+TXN-00575,2025-09-14,Mandaluyong,Tristan Garcia,Kuya Boyet,Haircut + Shave,39,36,230.0,Cash,2,Completed
+TXN-00576,2025-09-24,Paranaque,Mark Cruz,Kuya Dodong,Kids Haircut,20,36,120.0,Maya,2,Walk-out
+TXN-00577,2025-02-05,Pasig,Arvin Reyes,Kuya Boyet,Shave,24,4,100.0,GCash,1,No Show
+TXN-00578,2025-01-06,Pasig,Arvin Mendoza,Kuya Jojo,Shave,17,32,100.0,Cash,5,Completed
+TXN-00579,2025-02-10,Marikina,Mark Santos,Kuya Dodong,Hot Towel Shave,37,21,180.0,Maya,5,Completed
+TXN-00580,2025-04-10,Pasig,Arvin Ramos,Ate Ganda,Shave,22,15,100.0,Maya,4,Walk-out
+TXN-00581,2025-07-21,Pasig,Noel Santos,Ate Ganda,Shave,20,40,100.0,Maya,4,Completed
+TXN-00582,2025-07-29,Makati,Rex Flores,Mang Toto,Haircut + Shave,49,34,230.0,GCash,5,Walk-out
+TXN-00583,2025-06-17,Makati,Jose Rivera,Kuya Boyet,Haircut,34,19,150.0,GCash,5,Completed
+TXN-00584,2025-03-06,Taguig,Kuya Kim Ramos,Kuya Bong,Kids Haircut,15,37,120.0,Maya,3,Completed
+TXN-00585,2025-04-22,Pasig,Carlo Cruz,Kuya Boyet,Beard Trim,17,15,80.0,Cash,5,No Show
+TXN-00586,2025-04-05,Quezon City,Lando Santos,Ate Claire,Hair Color,85,36,450.0,Maya,5,Completed
+TXN-00587,2025-07-28,Quezon City,Renz Santos,Mang Toto,Hot Towel Shave,35,15,180.0,Cash,3,Walk-out
+TXN-00588,2025-07-26,Marikina,Gio Mendoza,Ate Ganda,Haircut,24,22,150.0,Cash,2,Completed
+TXN-00589,2025-01-16,Marikina,Arvin Reyes,Mang Romy,Kids Haircut,16,2,120.0,Maya,4,Completed
+TXN-00590,2025-11-25,Makati,Lando Torres,Mang Romy,Hair Color,63,32,450.0,Maya,2,Completed
+TXN-00591,2025-10-19,Mandaluyong,Lando Rivera,Ate Claire,Shave,24,25,100.0,Maya,2,Completed
+TXN-00592,2025-07-03,Makati,Paolo Rivera,Kuya Bong,Haircut,34,10,150.0,Maya,2,Walk-out
+TXN-00593,2025-04-13,Makati,Carlo Reyes,Mang Toto,Hair Color,79,38,450.0,GCash,3,Completed
+TXN-00594,2025-09-26,Taguig,Miguel Ramos,Kuya Boyet,Beard Trim,13,1,80.0,Cash,4,Completed
+TXN-00595,2025-09-18,Pasig,Paolo Garcia,Kuya Dodong,Shave,16,30,100.0,Cash,1,Completed
+TXN-00596,2025-05-03,Makati,Arvin Santos,Kuya Jojo,Haircut + Shave,35,10,230.0,Cash,3,Walk-out
+TXN-00597,2025-01-12,Marikina,Paolo Garcia,Kuya Bong,Haircut,30,4,150.0,Maya,5,No Show
+TXN-00598,2025-10-19,Mandaluyong,Renz Reyes,Mang Romy,Hot Towel Shave,37,30,180.0,Maya,1,Completed
+TXN-00599,2025-09-06,Mandaluyong,Jose Dela Cruz,Ate Ganda,Hair Color,68,45,450.0,Cash,5,Completed
+TXN-00600,2025-10-18,Pasig,Tristan Ramos,Kuya Dodong,Haircut + Shave,52,8,230.0,Maya,2,Completed
+TXN-00601,2025-07-23,Mandaluyong,Miguel Garcia,Kuya Jojo,Hot Towel Shave,31,41,180.0,Maya,4,Completed
+TXN-00602,2025-01-11,Paranaque,Gio Garcia,Kuya Bong,Hair Color,84,30,450.0,GCash,1,Walk-out
+TXN-00603,2025-11-11,Paranaque,Jose Mendoza,Kuya Jojo,Hair Color,81,24,450.0,Maya,4,Completed
+TXN-00604,2025-08-13,Caloocan,Mark Flores,Kuya Jojo,Haircut,22,22,150.0,GCash,2,Completed
+TXN-00605,2025-10-23,Caloocan,Mark Reyes,Kuya Boyet,Haircut,29,41,150.0,GCash,1,Completed
+TXN-00606,2025-08-03,Taguig,Andrei Santos,Kuya Bong,Beard Trim,10,28,80.0,Maya,4,Completed
+TXN-00607,2025-06-28,Quezon City,Tristan Santos,Kuya Boyet,Haircut + Shave,36,42,230.0,Cash,2,Completed
+TXN-00608,2025-01-16,Marikina,Arvin Garcia,Kuya Boyet,Kids Haircut,20,35,120.0,Maya,4,Completed
+TXN-00609,2025-08-13,Pasig,Juan Rivera,Kuya Bong,Kids Haircut,16,20,120.0,Maya,1,Completed
+TXN-00610,2025-09-09,Taguig,Kuya Kim Flores,Kuya Bong,Hot Towel Shave,38,31,180.0,GCash,3,Walk-out
+TXN-00611,2025-07-16,Marikina,Gio Garcia,Mang Toto,Shave,19,5,100.0,Maya,4,Completed
+TXN-00612,2025-11-09,Quezon City,Tristan Cruz,Mang Romy,Haircut,28,39,150.0,Maya,5,Completed
+TXN-00613,2025-06-19,Quezon City,Renz Torres,Kuya Boyet,Shave,15,15,100.0,Cash,3,Completed
+TXN-00614,2025-11-30,Pasig,Lando Cruz,Kuya Dodong,Haircut + Shave,43,23,230.0,Maya,2,Completed
+TXN-00615,2025-07-20,Pasig,Rex Ramos,Ate Ganda,Hair Color,60,20,450.0,Maya,3,Completed
+TXN-00616,2025-10-31,Mandaluyong,Miguel Mendoza,Ate Ganda,Hair Color,75,12,450.0,Cash,1,Completed
+TXN-00617,2025-05-23,Quezon City,Juan Ramos,Kuya Boyet,Haircut + Shave,49,10,230.0,GCash,3,No Show
+TXN-00618,2025-04-04,Quezon City,Lando Torres,Mang Toto,Kids Haircut,22,39,120.0,GCash,3,Completed
+TXN-00619,2025-07-27,Taguig,Renz Flores,Kuya Dodong,Kids Haircut,30,8,120.0,GCash,5,Completed
+TXN-00620,2025-05-30,Quezon City,Andrei Santos,Ate Ganda,Haircut,21,38,150.0,Cash,4,Completed
+TXN-00621,2025-01-14,Caloocan,Andrei Flores,Ate Claire,Haircut,29,21,150.0,Cash,1,Walk-out
+TXN-00622,2025-07-08,Taguig,Juan Cruz,Ate Claire,Beard Trim,14,38,80.0,Maya,4,No Show
+TXN-00623,2025-05-13,Paranaque,Rex Mendoza,Mang Romy,Beard Trim,16,25,80.0,GCash,1,Completed
+TXN-00624,2025-07-24,Paranaque,Paolo Flores,Kuya Dodong,Kids Haircut,27,16,120.0,GCash,1,Completed
+TXN-00625,2025-03-01,Caloocan,Renz Santos,Ate Claire,Shave,18,25,100.0,Cash,3,Completed
+TXN-00626,2025-12-29,Taguig,Renz Garcia,Kuya Bong,Hair Color,77,42,450.0,Maya,2,Completed
+TXN-00627,2025-09-26,Pasig,Noel Ramos,Kuya Boyet,Haircut + Shave,46,1,230.0,Cash,5,Completed
+TXN-00628,2025-07-22,Marikina,Mark Mendoza,Ate Ganda,Hair Color,81,2,450.0,Cash,3,Completed
+TXN-00629,2025-05-14,Taguig,Miguel Ramos,Kuya Jojo,Hair Color,82,31,450.0,GCash,4,Completed
+TXN-00630,2025-10-13,Caloocan,Mark Rivera,Ate Claire,Shave,20,16,100.0,Cash,3,Completed
+TXN-00631,2025-05-09,Mandaluyong,Tristan Garcia,Kuya Boyet,Beard Trim,12,16,80.0,Maya,1,Completed
+TXN-00632,2025-12-23,Paranaque,Arvin Flores,Kuya Dodong,Beard Trim,17,15,80.0,Maya,4,No Show
+TXN-00633,2025-03-25,Taguig,Andrei Flores,Kuya Dodong,Beard Trim,16,37,80.0,Cash,3,Completed
+TXN-00634,2025-04-29,Caloocan,Carlo Mendoza,Ate Ganda,Hot Towel Shave,25,11,180.0,Cash,2,Completed
+TXN-00635,2025-04-29,Makati,Arvin Mendoza,Kuya Bong,Shave,23,4,100.0,Cash,2,Completed
+TXN-00636,2025-09-17,Quezon City,Noel Rivera,Ate Ganda,Haircut,31,0,150.0,Maya,3,Completed
+TXN-00637,2025-10-16,Marikina,Carlo Flores,Mang Romy,Hot Towel Shave,39,15,180.0,Maya,5,Completed
+TXN-00638,2025-08-15,Marikina,Jose Reyes,Kuya Dodong,Haircut + Shave,39,5,230.0,Cash,4,Completed
+TXN-00639,2025-10-24,Quezon City,Arvin Cruz,Mang Romy,Beard Trim,10,29,80.0,GCash,1,Completed
+TXN-00640,2025-10-05,Mandaluyong,Jose Ramos,Ate Claire,Hot Towel Shave,37,19,180.0,GCash,3,Completed
+TXN-00641,2025-03-07,Pasig,Andrei Flores,Mang Toto,Beard Trim,20,10,80.0,Maya,3,Walk-out
+TXN-00642,2025-08-04,Pasig,Andrei Rivera,Kuya Boyet,Haircut + Shave,44,4,230.0,Maya,3,Completed
+TXN-00643,2025-11-10,Makati,Kuya Kim Cruz,Mang Romy,Shave,21,44,100.0,Maya,4,No Show
+TXN-00644,2025-11-24,Pasig,Lando Dela Cruz,Kuya Boyet,Haircut,31,25,150.0,GCash,3,Completed
+TXN-00645,2025-02-08,Pasig,Kuya Kim Dela Cruz,Ate Ganda,Hot Towel Shave,32,7,180.0,Cash,5,Completed
+TXN-00646,2025-02-11,Paranaque,Rex Cruz,Kuya Bong,Hair Color,73,19,450.0,GCash,2,Completed
+TXN-00647,2025-05-31,Taguig,Kuya Kim Mendoza,Mang Toto,Hair Color,60,33,450.0,GCash,2,Completed
+TXN-00648,2025-05-25,Mandaluyong,Kuya Kim Santos,Mang Romy,Hair Color,61,14,450.0,Cash,4,Completed
+TXN-00649,2025-02-09,Pasig,Paolo Dela Cruz,Mang Romy,Shave,19,24,100.0,Cash,3,Completed
+TXN-00650,2025-06-14,Makati,Kuya Kim Santos,Kuya Bong,Hot Towel Shave,32,43,180.0,Maya,3,Completed
+TXN-00651,2025-08-17,Makati,Gio Flores,Ate Claire,Kids Haircut,21,30,120.0,Maya,4,Walk-out
+TXN-00652,2025-05-24,Paranaque,Paolo Dela Cruz,Mang Toto,Hair Color,89,24,450.0,GCash,1,No Show
+TXN-00653,2025-12-30,Pasig,Juan Ramos,Kuya Jojo,Beard Trim,18,27,80.0,GCash,2,Completed
+TXN-00654,2025-01-14,Pasig,Paolo Garcia,Kuya Dodong,Hot Towel Shave,27,17,180.0,GCash,4,Completed
+TXN-00655,2025-02-20,Paranaque,Rex Torres,Ate Claire,Beard Trim,17,21,80.0,Cash,2,Completed
+TXN-00656,2025-10-15,Pasig,Gio Dela Cruz,Ate Claire,Kids Haircut,18,0,120.0,Cash,5,Walk-out
+TXN-00657,2025-09-14,Makati,Gio Torres,Kuya Jojo,Shave,18,3,100.0,Cash,3,Completed
+TXN-00658,2025-02-23,Makati,Rex Flores,Mang Romy,Kids Haircut,21,36,120.0,GCash,3,Completed
+TXN-00659,2025-05-05,Pasig,Jose Mendoza,Kuya Dodong,Hot Towel Shave,32,43,180.0,GCash,4,Walk-out
+TXN-00660,2025-08-15,Quezon City,Paolo Santos,Mang Toto,Haircut + Shave,52,2,230.0,GCash,4,Completed
+TXN-00661,2025-01-31,Caloocan,Noel Dela Cruz,Kuya Dodong,Hair Color,78,39,450.0,Cash,5,Completed
+TXN-00662,2025-08-09,Paranaque,Gio Flores,Kuya Jojo,Hair Color,62,33,450.0,GCash,4,Completed
+TXN-00663,2025-11-04,Makati,Renz Mendoza,Mang Toto,Hot Towel Shave,31,40,180.0,Maya,4,Completed
+TXN-00664,2025-05-14,Paranaque,Carlo Santos,Mang Romy,Hair Color,90,19,450.0,GCash,5,No Show
+TXN-00665,2025-03-28,Quezon City,Tristan Dela Cruz,Mang Toto,Beard Trim,18,44,80.0,Cash,3,Completed
+TXN-00666,2025-03-27,Makati,Juan Santos,Kuya Dodong,Haircut,33,45,150.0,GCash,1,Completed
+TXN-00667,2025-05-14,Makati,Jose Garcia,Mang Romy,Haircut + Shave,51,0,230.0,Maya,5,Completed
+TXN-00668,2025-01-04,Mandaluyong,Renz Garcia,Kuya Bong,Hair Color,72,7,450.0,Maya,1,Completed
+TXN-00669,2025-09-11,Taguig,Juan Cruz,Kuya Dodong,Haircut,21,16,150.0,GCash,2,Completed
+TXN-00670,2025-10-16,Mandaluyong,Paolo Dela Cruz,Kuya Boyet,Kids Haircut,28,37,120.0,GCash,5,Completed
+TXN-00671,2025-01-27,Taguig,Andrei Rivera,Kuya Boyet,Hot Towel Shave,37,31,180.0,Maya,5,Completed
+TXN-00672,2025-11-20,Taguig,Tristan Cruz,Mang Toto,Shave,19,22,100.0,Maya,3,Completed
+TXN-00673,2025-06-10,Caloocan,Noel Reyes,Kuya Bong,Shave,21,27,100.0,GCash,5,Walk-out
+TXN-00674,2025-07-14,Marikina,Paolo Ramos,Mang Romy,Hot Towel Shave,29,36,180.0,GCash,3,Completed
+TXN-00675,2025-12-02,Pasig,Tristan Rivera,Kuya Jojo,Beard Trim,12,44,80.0,Maya,3,Completed
+TXN-00676,2025-01-29,Mandaluyong,Juan Garcia,Mang Romy,Haircut,33,41,150.0,Maya,5,Completed
+TXN-00677,2025-05-06,Caloocan,Noel Garcia,Mang Romy,Haircut + Shave,54,19,230.0,Cash,1,Completed
+TXN-00678,2025-10-10,Mandaluyong,Juan Mendoza,Ate Claire,Hot Towel Shave,34,9,180.0,Maya,3,No Show
+TXN-00679,2025-06-26,Makati,Rex Santos,Mang Romy,Haircut,25,29,150.0,Maya,1,Walk-out
+TXN-00680,2025-11-13,Caloocan,Gio Santos,Kuya Dodong,Haircut,27,43,150.0,Cash,1,Completed
+TXN-00681,2025-01-02,Marikina,Lando Dela Cruz,Mang Toto,Beard Trim,15,45,80.0,Cash,2,Walk-out
+TXN-00682,2025-04-02,Makati,Paolo Garcia,Kuya Bong,Kids Haircut,21,12,120.0,GCash,2,Completed
+TXN-00683,2025-02-25,Mandaluyong,Paolo Mendoza,Ate Claire,Beard Trim,18,2,80.0,Maya,5,Completed
+TXN-00684,2025-02-27,Makati,Andrei Flores,Kuya Dodong,Kids Haircut,24,15,120.0,GCash,5,Completed
+TXN-00685,2025-01-17,Makati,Kuya Kim Torres,Kuya Boyet,Hot Towel Shave,26,24,180.0,GCash,1,Completed
+TXN-00686,2025-03-15,Marikina,Lando Mendoza,Kuya Bong,Haircut + Shave,46,2,230.0,GCash,4,Walk-out
+TXN-00687,2025-12-23,Taguig,Kuya Kim Garcia,Kuya Bong,Hot Towel Shave,27,10,180.0,Cash,3,Walk-out
+TXN-00688,2025-07-06,Pasig,Miguel Torres,Kuya Bong,Hot Towel Shave,30,39,180.0,Maya,5,Completed
+TXN-00689,2025-01-11,Pasig,Rex Cruz,Ate Ganda,Shave,25,27,100.0,Cash,3,Completed
+TXN-00690,2025-03-09,Paranaque,Mark Flores,Kuya Bong,Hair Color,83,15,450.0,Maya,3,Completed
+TXN-00691,2025-04-09,Caloocan,Kuya Kim Reyes,Ate Claire,Shave,15,2,100.0,Cash,3,Completed
+TXN-00692,2025-02-28,Marikina,Jose Cruz,Kuya Dodong,Haircut + Shave,51,25,230.0,Maya,1,Completed
+TXN-00693,2025-10-25,Caloocan,Andrei Dela Cruz,Kuya Dodong,Haircut,29,8,150.0,GCash,1,Completed
+TXN-00694,2025-12-02,Caloocan,Jose Torres,Kuya Dodong,Hot Towel Shave,31,25,180.0,Maya,4,Completed
+TXN-00695,2025-09-07,Mandaluyong,Gio Torres,Mang Romy,Beard Trim,18,39,80.0,Cash,1,Completed
+TXN-00696,2025-05-22,Marikina,Paolo Ramos,Mang Toto,Haircut + Shave,55,31,230.0,Maya,1,Completed
+TXN-00697,2025-06-25,Quezon City,Carlo Flores,Mang Toto,Haircut + Shave,36,28,230.0,GCash,3,Completed
+TXN-00698,2025-07-25,Makati,Paolo Rivera,Mang Romy,Haircut,33,22,150.0,Cash,2,Completed
+TXN-00699,2025-04-24,Taguig,Andrei Ramos,Kuya Dodong,Hair Color,68,13,450.0,Maya,1,Completed
+TXN-00700,2025-10-19,Quezon City,Lando Torres,Ate Claire,Haircut + Shave,54,22,230.0,Cash,3,Completed
+TXN-00701,2025-02-09,Paranaque,Tristan Garcia,Ate Ganda,Hot Towel Shave,27,1,180.0,Cash,5,Completed
+TXN-00702,2025-02-25,Mandaluyong,Mark Garcia,Kuya Bong,Shave,17,15,100.0,Cash,2,Completed
+TXN-00703,2025-11-12,Quezon City,Renz Dela Cruz,Kuya Bong,Hot Towel Shave,40,43,180.0,Maya,4,Completed
+TXN-00704,2025-06-24,Caloocan,Gio Garcia,Mang Toto,Haircut,33,33,150.0,GCash,4,Completed
+TXN-00705,2025-12-09,Pasig,Andrei Torres,Kuya Bong,Beard Trim,11,44,80.0,Maya,5,Completed
+TXN-00706,2025-04-16,Makati,Juan Garcia,Kuya Boyet,Haircut,23,8,150.0,Cash,4,Walk-out
+TXN-00707,2025-10-11,Taguig,Mark Cruz,Kuya Jojo,Haircut + Shave,52,32,230.0,Cash,5,Completed
+TXN-00708,2025-03-02,Makati,Paolo Dela Cruz,Mang Romy,Beard Trim,15,33,80.0,GCash,3,Walk-out
+TXN-00709,2025-12-03,Marikina,Andrei Torres,Mang Romy,Hair Color,89,39,450.0,Cash,4,Completed
+TXN-00710,2025-03-02,Paranaque,Renz Dela Cruz,Kuya Dodong,Haircut,35,27,150.0,Cash,3,Completed
+TXN-00711,2025-09-04,Pasig,Carlo Santos,Mang Romy,Beard Trim,11,7,80.0,Maya,5,Completed
+TXN-00712,2025-10-18,Paranaque,Lando Rivera,Mang Toto,Beard Trim,13,42,80.0,Cash,4,Completed
+TXN-00713,2025-03-14,Caloocan,Carlo Torres,Kuya Bong,Haircut + Shave,41,44,230.0,GCash,3,Completed
+TXN-00714,2025-04-07,Marikina,Lando Rivera,Ate Claire,Shave,23,0,100.0,Cash,3,No Show
+TXN-00715,2025-04-08,Pasig,Jose Mendoza,Kuya Jojo,Shave,25,35,100.0,Cash,5,No Show
+TXN-00716,2025-02-04,Makati,Arvin Cruz,Kuya Dodong,Hot Towel Shave,31,28,180.0,Cash,5,Completed
+TXN-00717,2025-09-14,Paranaque,Noel Reyes,Mang Romy,Hot Towel Shave,29,33,180.0,Maya,3,Walk-out
+TXN-00718,2025-09-09,Paranaque,Noel Garcia,Kuya Boyet,Haircut + Shave,43,40,230.0,GCash,5,Completed
+TXN-00719,2025-05-30,Marikina,Kuya Kim Santos,Kuya Dodong,Hair Color,68,40,450.0,GCash,4,Completed
+TXN-00720,2025-09-25,Marikina,Andrei Cruz,Kuya Boyet,Hot Towel Shave,39,35,180.0,Maya,4,Completed
+TXN-00721,2025-01-29,Quezon City,Andrei Cruz,Ate Ganda,Hair Color,83,22,450.0,GCash,1,Completed
+TXN-00722,2025-04-30,Marikina,Gio Mendoza,Ate Ganda,Haircut,23,32,150.0,GCash,4,Completed
+TXN-00723,2025-02-01,Marikina,Mark Dela Cruz,Ate Claire,Shave,16,1,100.0,Cash,5,Completed
+TXN-00724,2025-10-04,Makati,Juan Rivera,Kuya Dodong,Haircut + Shave,47,3,230.0,Maya,3,Completed
+TXN-00725,2025-01-29,Caloocan,Paolo Mendoza,Ate Claire,Hair Color,89,6,450.0,Cash,1,Completed
+TXN-00726,2025-02-01,Caloocan,Mark Ramos,Ate Ganda,Hot Towel Shave,33,35,180.0,Maya,2,Completed
+TXN-00727,2025-05-21,Paranaque,Gio Santos,Kuya Dodong,Haircut,25,8,150.0,GCash,2,Completed
+TXN-00728,2025-01-30,Makati,Lando Mendoza,Ate Ganda,Kids Haircut,16,39,120.0,GCash,3,Completed
+TXN-00729,2025-10-17,Makati,Tristan Dela Cruz,Kuya Dodong,Kids Haircut,15,19,120.0,GCash,1,Walk-out
+TXN-00730,2025-11-20,Caloocan,Gio Mendoza,Mang Toto,Haircut,33,45,150.0,Maya,1,Completed
+TXN-00731,2025-09-18,Taguig,Miguel Dela Cruz,Kuya Jojo,Hot Towel Shave,33,28,180.0,Cash,1,Completed
+TXN-00732,2025-09-25,Pasig,Noel Ramos,Kuya Jojo,Shave,25,19,100.0,GCash,3,Completed
+TXN-00733,2025-04-02,Mandaluyong,Paolo Garcia,Kuya Boyet,Kids Haircut,27,36,120.0,Cash,3,Completed
+TXN-00734,2025-12-27,Makati,Arvin Garcia,Kuya Dodong,Kids Haircut,25,32,120.0,Cash,2,Completed
+TXN-00735,2025-04-08,Makati,Paolo Torres,Mang Toto,Haircut,25,8,150.0,GCash,2,Completed
+TXN-00736,2025-09-12,Caloocan,Rex Rivera,Kuya Boyet,Kids Haircut,27,1,120.0,Maya,5,Completed
+TXN-00737,2025-01-23,Caloocan,Miguel Torres,Kuya Bong,Hair Color,63,43,450.0,Cash,3,Completed
+TXN-00738,2025-10-23,Paranaque,Paolo Santos,Kuya Dodong,Haircut,35,25,150.0,Maya,4,Completed
+TXN-00739,2025-06-01,Pasig,Carlo Cruz,Kuya Jojo,Hot Towel Shave,34,19,180.0,GCash,3,No Show
+TXN-00740,2025-11-25,Makati,Arvin Santos,Mang Toto,Haircut + Shave,52,9,230.0,Cash,4,Completed
+TXN-00741,2025-03-27,Marikina,Miguel Mendoza,Kuya Jojo,Kids Haircut,26,14,120.0,Cash,2,Completed
+TXN-00742,2025-06-20,Caloocan,Miguel Cruz,Ate Claire,Beard Trim,14,22,80.0,Cash,3,Completed
+TXN-00743,2025-03-22,Paranaque,Rex Torres,Kuya Dodong,Beard Trim,16,35,80.0,Maya,1,Completed
+TXN-00744,2025-04-15,Makati,Mark Rivera,Mang Romy,Shave,17,18,100.0,Cash,1,Completed
+TXN-00745,2025-01-29,Paranaque,Gio Cruz,Mang Toto,Shave,21,25,100.0,Maya,4,Completed
+TXN-00746,2025-07-09,Paranaque,Jose Reyes,Ate Ganda,Hot Towel Shave,34,35,180.0,Cash,1,Completed
+TXN-00747,2025-12-14,Pasig,Tristan Flores,Kuya Jojo,Shave,19,14,100.0,Cash,3,Completed
+TXN-00748,2025-11-30,Pasig,Lando Flores,Kuya Boyet,Haircut,25,30,150.0,GCash,5,Completed
+TXN-00749,2025-01-19,Quezon City,Tristan Torres,Kuya Dodong,Hot Towel Shave,36,44,180.0,GCash,1,Completed
+TXN-00750,2025-07-02,Makati,Andrei Flores,Ate Claire,Haircut,25,17,150.0,Maya,4,Completed
+TXN-00751,2025-09-09,Pasig,Paolo Santos,Ate Ganda,Shave,25,42,100.0,Maya,1,Completed
+TXN-00752,2025-03-23,Marikina,Carlo Reyes,Kuya Jojo,Shave,15,26,100.0,GCash,4,Completed
+TXN-00753,2025-11-01,Mandaluyong,Mark Ramos,Mang Toto,Beard Trim,16,30,80.0,GCash,1,Completed
+TXN-00754,2025-01-05,Taguig,Tristan Torres,Kuya Dodong,Beard Trim,20,42,80.0,Cash,4,Walk-out
+TXN-00755,2025-03-28,Pasig,Tristan Dela Cruz,Kuya Dodong,Kids Haircut,18,22,120.0,GCash,3,Completed
+TXN-00756,2025-02-13,Mandaluyong,Arvin Cruz,Ate Ganda,Haircut,34,41,150.0,GCash,2,Completed
+TXN-00757,2025-09-16,Paranaque,Rex Garcia,Ate Ganda,Kids Haircut,20,36,120.0,GCash,5,Completed
+TXN-00758,2025-04-23,Taguig,Renz Reyes,Mang Toto,Beard Trim,15,12,80.0,Cash,3,No Show
+TXN-00759,2025-06-20,Pasig,Paolo Torres,Ate Ganda,Shave,18,23,100.0,Maya,1,Walk-out
+TXN-00760,2025-09-04,Makati,Juan Santos,Kuya Bong,Haircut,30,36,150.0,Cash,3,Completed
+TXN-00761,2025-09-23,Paranaque,Kuya Kim Mendoza,Kuya Dodong,Haircut + Shave,39,12,230.0,GCash,2,Completed
+TXN-00762,2025-11-22,Taguig,Carlo Mendoza,Kuya Boyet,Kids Haircut,25,8,120.0,GCash,1,Completed
+TXN-00763,2025-08-24,Mandaluyong,Carlo Cruz,Kuya Bong,Haircut + Shave,47,45,230.0,Cash,2,Walk-out
+TXN-00764,2025-08-27,Pasig,Paolo Flores,Mang Toto,Kids Haircut,27,2,120.0,Cash,1,Completed
+TXN-00765,2025-11-02,Taguig,Juan Cruz,Kuya Jojo,Kids Haircut,25,31,120.0,GCash,1,Completed
+TXN-00766,2025-01-14,Mandaluyong,Gio Dela Cruz,Kuya Bong,Haircut,25,8,150.0,GCash,4,Walk-out
+TXN-00767,2025-04-08,Quezon City,Jose Reyes,Kuya Dodong,Haircut,33,14,150.0,GCash,4,Completed
+TXN-00768,2025-11-09,Marikina,Renz Mendoza,Mang Romy,Hair Color,72,33,450.0,Cash,4,Completed
+TXN-00769,2025-12-31,Paranaque,Lando Cruz,Ate Claire,Shave,19,17,100.0,GCash,4,Completed
+TXN-00770,2025-02-08,Caloocan,Juan Flores,Mang Toto,Hair Color,70,26,450.0,Maya,4,Completed
+TXN-00771,2025-04-21,Quezon City,Rex Dela Cruz,Ate Claire,Beard Trim,20,10,80.0,GCash,4,Completed
+TXN-00772,2025-02-23,Quezon City,Renz Rivera,Kuya Bong,Shave,20,25,100.0,GCash,4,Completed
+TXN-00773,2025-10-09,Quezon City,Arvin Mendoza,Kuya Boyet,Hair Color,89,41,450.0,Maya,2,Completed
+TXN-00774,2025-08-18,Mandaluyong,Tristan Mendoza,Mang Toto,Beard Trim,10,35,80.0,GCash,4,Completed
+TXN-00775,2025-09-05,Mandaluyong,Kuya Kim Cruz,Kuya Dodong,Beard Trim,19,4,80.0,Maya,4,Completed
+TXN-00776,2025-01-28,Caloocan,Arvin Dela Cruz,Ate Ganda,Shave,25,4,100.0,Cash,4,Completed
+TXN-00777,2025-12-20,Caloocan,Miguel Flores,Kuya Dodong,Hair Color,82,14,450.0,Maya,4,Completed
+TXN-00778,2025-01-14,Makati,Carlo Santos,Kuya Bong,Hot Towel Shave,28,1,180.0,Cash,2,Completed
+TXN-00779,2025-12-03,Makati,Mark Flores,Kuya Dodong,Hair Color,65,30,450.0,GCash,3,Completed
+TXN-00780,2025-03-29,Paranaque,Mark Flores,Kuya Jojo,Haircut,29,4,150.0,Cash,1,Completed
+TXN-00781,2025-11-20,Paranaque,Jose Dela Cruz,Mang Romy,Shave,18,9,100.0,Maya,4,Completed
+TXN-00782,2025-06-28,Marikina,Gio Dela Cruz,Kuya Boyet,Haircut,33,7,150.0,Maya,1,Completed
+TXN-00783,2025-11-06,Pasig,Mark Santos,Kuya Bong,Hot Towel Shave,26,10,180.0,Maya,4,Completed
+TXN-00784,2025-10-05,Pasig,Arvin Dela Cruz,Kuya Boyet,Haircut,35,6,150.0,Maya,5,Completed
+TXN-00785,2025-10-15,Caloocan,Gio Flores,Kuya Bong,Hair Color,64,38,450.0,GCash,2,No Show
+TXN-00786,2025-10-06,Caloocan,Andrei Rivera,Mang Romy,Haircut + Shave,38,42,230.0,Cash,3,Walk-out
+TXN-00787,2025-11-13,Mandaluyong,Lando Flores,Kuya Boyet,Haircut + Shave,36,40,230.0,GCash,2,Completed
+TXN-00788,2025-11-20,Pasig,Renz Ramos,Ate Claire,Hot Towel Shave,32,8,180.0,Cash,2,Completed
+TXN-00789,2025-07-08,Pasig,Carlo Rivera,Kuya Boyet,Hot Towel Shave,25,26,180.0,GCash,1,Completed
+TXN-00790,2025-01-11,Quezon City,Arvin Garcia,Kuya Boyet,Hot Towel Shave,39,39,180.0,Cash,2,Completed
+TXN-00791,2025-10-29,Quezon City,Kuya Kim Santos,Kuya Bong,Kids Haircut,25,6,120.0,Maya,1,Completed
+TXN-00792,2025-02-23,Caloocan,Kuya Kim Reyes,Ate Ganda,Beard Trim,20,20,80.0,GCash,2,Completed
+TXN-00793,2025-08-30,Paranaque,Juan Rivera,Kuya Dodong,Kids Haircut,25,24,120.0,GCash,4,No Show
+TXN-00794,2025-04-29,Taguig,Juan Garcia,Kuya Dodong,Beard Trim,17,17,80.0,Cash,2,Completed
+TXN-00795,2025-09-17,Paranaque,Paolo Reyes,Kuya Bong,Shave,24,2,100.0,Maya,4,Walk-out
+TXN-00796,2025-10-03,Mandaluyong,Gio Garcia,Ate Ganda,Shave,24,42,100.0,GCash,4,Completed
+TXN-00797,2025-09-12,Mandaluyong,Kuya Kim Garcia,Ate Claire,Hair Color,80,37,450.0,GCash,4,Completed
+TXN-00798,2025-08-26,Pasig,Carlo Rivera,Mang Romy,Hair Color,88,25,450.0,GCash,3,Completed
+TXN-00799,2025-10-09,Quezon City,Arvin Santos,Kuya Bong,Kids Haircut,15,32,120.0,Maya,3,Completed
+TXN-00800,2025-05-25,Mandaluyong,Gio Reyes,Kuya Bong,Shave,19,15,100.0,Maya,1,Walk-out
+TXN-00801,2025-11-20,Makati,Arvin Reyes,Ate Ganda,Kids Haircut,23,29,120.0,GCash,1,Completed
+TXN-00802,2025-05-17,Mandaluyong,Arvin Ramos,Ate Claire,Kids Haircut,20,24,120.0,GCash,4,Completed
+TXN-00803,2025-07-19,Taguig,Arvin Mendoza,Mang Toto,Kids Haircut,21,2,120.0,Maya,5,Completed
+TXN-00804,2025-08-25,Taguig,Arvin Rivera,Ate Claire,Haircut + Shave,54,26,230.0,Cash,2,Completed
+TXN-00805,2025-02-17,Paranaque,Arvin Torres,Mang Toto,Kids Haircut,24,10,120.0,GCash,3,Completed
+TXN-00806,2025-10-05,Taguig,Mark Mendoza,Kuya Boyet,Shave,21,18,100.0,Cash,4,Completed
+TXN-00807,2025-06-11,Marikina,Rex Garcia,Mang Romy,Beard Trim,12,34,80.0,Cash,5,No Show
+TXN-00808,2025-04-07,Caloocan,Arvin Torres,Ate Ganda,Shave,16,0,100.0,Cash,2,Completed
+TXN-00809,2025-01-26,Makati,Tristan Flores,Kuya Bong,Shave,19,44,100.0,GCash,4,Completed
+TXN-00810,2025-04-16,Quezon City,Gio Reyes,Kuya Boyet,Haircut,33,39,150.0,GCash,1,Walk-out
+TXN-00811,2025-06-28,Pasig,Lando Torres,Ate Ganda,Kids Haircut,20,26,120.0,Cash,1,Completed
+TXN-00812,2025-06-22,Quezon City,Andrei Torres,Kuya Dodong,Shave,22,27,100.0,Maya,2,Completed
+TXN-00813,2025-01-19,Taguig,Tristan Flores,Kuya Jojo,Beard Trim,19,3,80.0,Maya,5,Completed
+TXN-00814,2025-09-22,Quezon City,Jose Ramos,Kuya Boyet,Hot Towel Shave,36,5,180.0,Cash,4,Completed
+TXN-00815,2025-10-13,Paranaque,Jose Ramos,Ate Claire,Hair Color,66,1,450.0,Maya,3,Completed
+TXN-00816,2025-04-22,Taguig,Kuya Kim Reyes,Ate Ganda,Kids Haircut,22,3,120.0,Maya,4,Walk-out
+TXN-00817,2025-02-07,Paranaque,Jose Dela Cruz,Kuya Bong,Haircut + Shave,47,2,230.0,Cash,4,Completed
+TXN-00818,2025-05-09,Pasig,Mark Dela Cruz,Ate Ganda,Shave,15,17,100.0,Maya,4,Completed
+TXN-00819,2025-10-05,Caloocan,Kuya Kim Mendoza,Ate Claire,Haircut + Shave,47,10,230.0,GCash,4,No Show
+TXN-00820,2025-06-18,Quezon City,Juan Torres,Ate Ganda,Shave,16,45,100.0,Cash,4,Completed
+TXN-00821,2025-01-07,Paranaque,Lando Garcia,Kuya Boyet,Kids Haircut,17,26,120.0,Maya,2,Completed
+TXN-00822,2025-10-08,Makati,Juan Ramos,Kuya Bong,Shave,16,41,100.0,Maya,5,Completed
+TXN-00823,2025-01-23,Taguig,Rex Reyes,Kuya Dodong,Beard Trim,14,24,80.0,Cash,3,Completed
+TXN-00824,2025-01-16,Caloocan,Jose Rivera,Kuya Dodong,Shave,23,0,100.0,Cash,2,Completed
+TXN-00825,2025-12-02,Taguig,Mark Rivera,Kuya Bong,Hair Color,78,29,450.0,GCash,2,Completed
+TXN-00826,2025-06-08,Taguig,Lando Torres,Kuya Jojo,Haircut,32,42,150.0,Maya,4,Walk-out
+TXN-00827,2025-07-20,Makati,Juan Cruz,Kuya Boyet,Shave,16,19,100.0,Maya,3,Completed
+TXN-00828,2025-10-08,Mandaluyong,Tristan Torres,Kuya Bong,Hair Color,89,35,450.0,GCash,2,No Show
+TXN-00829,2025-07-08,Taguig,Jose Dela Cruz,Kuya Boyet,Haircut,35,30,150.0,Cash,3,Completed
+TXN-00830,2025-06-07,Makati,Mark Cruz,Kuya Boyet,Hair Color,68,37,450.0,GCash,5,Completed
+TXN-00831,2025-09-22,Taguig,Gio Torres,Ate Claire,Kids Haircut,22,27,120.0,Cash,2,Completed
+TXN-00832,2025-08-06,Mandaluyong,Lando Cruz,Kuya Bong,Haircut,31,43,150.0,GCash,2,Completed
+TXN-00833,2025-08-19,Paranaque,Andrei Torres,Kuya Bong,Shave,25,34,100.0,Cash,3,Completed
+TXN-00834,2025-09-26,Pasig,Tristan Dela Cruz,Kuya Boyet,Beard Trim,18,9,80.0,Maya,4,No Show
+TXN-00835,2025-05-16,Pasig,Juan Santos,Ate Claire,Kids Haircut,16,45,120.0,GCash,2,Completed
+TXN-00836,2025-08-25,Paranaque,Noel Santos,Kuya Bong,Hot Towel Shave,28,41,180.0,Maya,4,Completed
+TXN-00837,2025-11-12,Quezon City,Rex Garcia,Ate Claire,Shave,23,0,100.0,Cash,2,Completed
+TXN-00838,2025-11-01,Makati,Renz Dela Cruz,Mang Toto,Shave,21,22,100.0,Maya,2,Completed
+TXN-00839,2025-10-01,Quezon City,Andrei Flores,Kuya Dodong,Beard Trim,13,42,80.0,Maya,5,Walk-out
+TXN-00840,2025-06-23,Makati,Arvin Garcia,Mang Toto,Haircut,35,10,150.0,Cash,3,No Show
+TXN-00841,2025-11-21,Taguig,Noel Cruz,Ate Claire,Haircut + Shave,53,34,230.0,Maya,1,Completed
+TXN-00842,2025-10-31,Paranaque,Tristan Reyes,Kuya Boyet,Haircut + Shave,42,11,230.0,GCash,2,Completed
+TXN-00843,2025-08-19,Taguig,Tristan Ramos,Mang Romy,Hair Color,88,1,450.0,Cash,4,Completed
+TXN-00844,2025-01-29,Taguig,Juan Mendoza,Ate Ganda,Haircut + Shave,36,19,230.0,GCash,5,Completed
+TXN-00845,2025-07-15,Paranaque,Miguel Flores,Kuya Boyet,Hair Color,85,25,450.0,GCash,3,Completed
+TXN-00846,2025-04-21,Caloocan,Paolo Garcia,Kuya Bong,Haircut,31,34,150.0,Maya,2,Walk-out
+TXN-00847,2025-01-16,Mandaluyong,Gio Torres,Kuya Dodong,Beard Trim,18,37,80.0,Cash,5,No Show
+TXN-00848,2025-05-04,Pasig,Miguel Flores,Ate Ganda,Kids Haircut,27,43,120.0,Maya,2,No Show
+TXN-00849,2025-06-12,Pasig,Mark Mendoza,Kuya Dodong,Haircut + Shave,36,1,230.0,Cash,1,Completed
+TXN-00850,2025-08-25,Makati,Paolo Santos,Kuya Bong,Hot Towel Shave,30,17,180.0,GCash,3,Completed
+TXN-00851,2025-10-08,Quezon City,Jose Cruz,Kuya Boyet,Hair Color,63,43,450.0,GCash,4,Walk-out
+TXN-00852,2025-03-18,Paranaque,Juan Torres,Mang Romy,Kids Haircut,18,0,120.0,Cash,1,Completed
+TXN-00853,2025-01-27,Quezon City,Rex Ramos,Kuya Dodong,Shave,19,41,100.0,Cash,1,Completed
+TXN-00854,2025-12-04,Quezon City,Paolo Mendoza,Mang Romy,Beard Trim,15,35,80.0,Maya,5,Completed
+TXN-00855,2025-12-01,Mandaluyong,Noel Garcia,Mang Romy,Haircut + Shave,35,18,230.0,GCash,5,Completed
+TXN-00856,2025-12-04,Makati,Kuya Kim Torres,Mang Toto,Hair Color,79,13,450.0,Maya,2,Completed
+TXN-00857,2025-11-02,Quezon City,Juan Reyes,Kuya Boyet,Shave,15,15,100.0,GCash,4,Completed
+TXN-00858,2025-04-20,Mandaluyong,Carlo Santos,Ate Ganda,Hair Color,73,3,450.0,GCash,5,Completed
+TXN-00859,2025-10-12,Mandaluyong,Gio Rivera,Ate Ganda,Hair Color,70,37,450.0,GCash,5,Completed
+TXN-00860,2025-08-11,Marikina,Lando Ramos,Mang Romy,Kids Haircut,15,27,120.0,GCash,4,Walk-out
+TXN-00861,2025-09-16,Taguig,Rex Flores,Kuya Jojo,Hot Towel Shave,27,40,180.0,GCash,4,Walk-out
+TXN-00862,2025-06-17,Marikina,Tristan Mendoza,Mang Toto,Kids Haircut,30,19,120.0,Cash,3,Completed
+TXN-00863,2025-06-28,Pasig,Jose Ramos,Kuya Jojo,Hot Towel Shave,29,43,180.0,Maya,3,Completed
+TXN-00864,2025-01-19,Quezon City,Lando Ramos,Mang Toto,Shave,21,15,100.0,Cash,4,Completed
+TXN-00865,2025-11-11,Pasig,Renz Santos,Kuya Dodong,Kids Haircut,30,27,120.0,Maya,5,Completed
+TXN-00866,2025-09-07,Makati,Kuya Kim Dela Cruz,Kuya Boyet,Kids Haircut,20,32,120.0,Maya,2,Completed
+TXN-00867,2025-10-07,Taguig,Andrei Mendoza,Kuya Jojo,Haircut + Shave,38,26,230.0,Maya,3,Completed
+TXN-00868,2025-05-07,Caloocan,Andrei Mendoza,Mang Romy,Hot Towel Shave,36,0,180.0,GCash,3,Completed
+TXN-00869,2025-03-13,Quezon City,Carlo Reyes,Mang Romy,Kids Haircut,29,5,120.0,Cash,5,Completed
+TXN-00870,2025-06-10,Paranaque,Lando Ramos,Kuya Boyet,Haircut + Shave,47,25,230.0,Maya,1,Completed
+TXN-00871,2025-09-01,Caloocan,Carlo Cruz,Kuya Boyet,Haircut,24,19,150.0,Maya,1,Walk-out
+TXN-00872,2025-09-03,Quezon City,Mark Reyes,Ate Ganda,Haircut + Shave,39,15,230.0,Cash,3,Completed
+TXN-00873,2025-07-28,Taguig,Gio Ramos,Kuya Jojo,Shave,19,28,100.0,Maya,5,Completed
+TXN-00874,2025-11-28,Marikina,Carlo Santos,Kuya Bong,Haircut,23,18,150.0,Maya,2,Completed
+TXN-00875,2025-04-11,Pasig,Renz Ramos,Kuya Bong,Shave,17,2,100.0,GCash,4,Completed
+TXN-00876,2025-01-16,Pasig,Andrei Flores,Mang Romy,Beard Trim,12,4,80.0,GCash,3,Completed
+TXN-00877,2025-06-24,Caloocan,Miguel Santos,Ate Claire,Haircut + Shave,36,20,230.0,Maya,3,Completed
+TXN-00878,2025-05-22,Taguig,Rex Cruz,Kuya Dodong,Haircut,27,10,150.0,Cash,3,Completed
+TXN-00879,2025-02-25,Pasig,Kuya Kim Mendoza,Kuya Boyet,Beard Trim,16,12,80.0,GCash,3,Walk-out
+TXN-00880,2025-04-29,Caloocan,Kuya Kim Flores,Kuya Jojo,Hair Color,74,32,450.0,Maya,2,Completed
+TXN-00881,2025-01-20,Makati,Andrei Dela Cruz,Kuya Bong,Shave,22,14,100.0,GCash,4,Walk-out
+TXN-00882,2025-07-11,Taguig,Andrei Flores,Kuya Boyet,Hair Color,72,1,450.0,Maya,2,Completed
+TXN-00883,2025-06-04,Makati,Kuya Kim Reyes,Kuya Jojo,Beard Trim,13,39,80.0,Maya,2,Walk-out
+TXN-00884,2025-04-05,Pasig,Mark Santos,Ate Claire,Hair Color,87,10,450.0,GCash,4,Completed
+TXN-00885,2025-12-02,Paranaque,Paolo Garcia,Kuya Bong,Shave,18,27,100.0,GCash,3,Completed
+TXN-00886,2025-11-25,Caloocan,Gio Rivera,Ate Claire,Hot Towel Shave,40,1,180.0,Cash,2,Completed
+TXN-00887,2025-10-21,Paranaque,Rex Ramos,Mang Romy,Shave,19,22,100.0,Maya,4,Completed
+TXN-00888,2025-03-05,Mandaluyong,Arvin Torres,Ate Ganda,Kids Haircut,18,4,120.0,Maya,4,Completed
+TXN-00889,2025-02-11,Taguig,Kuya Kim Ramos,Kuya Bong,Hot Towel Shave,32,40,180.0,Cash,4,Walk-out
+TXN-00890,2025-01-11,Pasig,Carlo Cruz,Ate Claire,Haircut,30,42,150.0,GCash,3,No Show
+TXN-00891,2025-06-27,Paranaque,Juan Garcia,Kuya Dodong,Hair Color,80,1,450.0,Cash,1,Completed
+TXN-00892,2025-11-26,Paranaque,Lando Reyes,Mang Toto,Beard Trim,18,38,80.0,Maya,2,Completed
+TXN-00893,2025-01-10,Caloocan,Rex Dela Cruz,Kuya Bong,Haircut + Shave,42,10,230.0,Cash,3,Completed
+TXN-00894,2025-07-14,Taguig,Kuya Kim Reyes,Kuya Dodong,Haircut + Shave,44,21,230.0,GCash,2,Completed
+TXN-00895,2025-05-03,Quezon City,Kuya Kim Mendoza,Ate Claire,Haircut,29,31,150.0,GCash,3,Completed
+TXN-00896,2025-07-23,Caloocan,Arvin Garcia,Kuya Bong,Beard Trim,13,11,80.0,Cash,1,Completed
+TXN-00897,2025-08-10,Mandaluyong,Juan Reyes,Mang Romy,Shave,17,37,100.0,Maya,3,Completed
+TXN-00898,2025-04-22,Mandaluyong,Tristan Santos,Mang Toto,Haircut + Shave,54,31,230.0,Cash,1,Completed
+TXN-00899,2025-09-28,Quezon City,Paolo Ramos,Kuya Dodong,Hair Color,71,42,450.0,Cash,5,Completed
+TXN-00900,2025-07-12,Makati,Carlo Garcia,Ate Claire,Haircut + Shave,52,12,230.0,Maya,1,Completed
+TXN-00901,2025-12-13,Pasig,Arvin Santos,Kuya Bong,Hair Color,83,19,450.0,GCash,2,Completed
+TXN-00902,2025-12-19,Makati,Tristan Santos,Kuya Bong,Shave,24,3,100.0,Maya,2,Completed
+TXN-00903,2025-06-10,Paranaque,Gio Flores,Mang Toto,Hair Color,85,34,450.0,GCash,4,Completed
+TXN-00904,2025-07-28,Caloocan,Mark Rivera,Kuya Boyet,Beard Trim,19,41,80.0,Maya,3,Completed
+TXN-00905,2025-07-21,Mandaluyong,Noel Reyes,Ate Ganda,Kids Haircut,22,26,120.0,Maya,2,Completed
+TXN-00906,2025-03-21,Quezon City,Kuya Kim Ramos,Kuya Dodong,Haircut + Shave,46,25,230.0,GCash,2,Completed
+TXN-00907,2025-07-11,Paranaque,Arvin Reyes,Mang Toto,Shave,20,39,100.0,GCash,1,Completed
+TXN-00908,2025-12-11,Quezon City,Miguel Mendoza,Kuya Bong,Haircut,26,9,150.0,GCash,5,Completed
+TXN-00909,2025-11-13,Taguig,Renz Dela Cruz,Kuya Boyet,Hair Color,79,13,450.0,Cash,4,Completed
+TXN-00910,2025-04-01,Paranaque,Gio Santos,Kuya Bong,Shave,17,41,100.0,Cash,3,Completed
+TXN-00911,2025-03-20,Paranaque,Arvin Flores,Mang Toto,Haircut + Shave,42,23,230.0,Cash,2,Walk-out
+TXN-00912,2025-05-04,Makati,Juan Torres,Kuya Boyet,Haircut + Shave,48,12,230.0,Cash,4,Completed
+TXN-00913,2025-01-28,Makati,Kuya Kim Torres,Mang Romy,Haircut + Shave,43,44,230.0,GCash,2,No Show
+TXN-00914,2025-07-02,Makati,Kuya Kim Torres,Ate Claire,Beard Trim,16,20,80.0,GCash,3,Completed
+TXN-00915,2025-05-15,Makati,Jose Rivera,Ate Claire,Shave,18,19,100.0,Cash,5,Completed
+TXN-00916,2025-11-01,Mandaluyong,Miguel Torres,Mang Romy,Shave,23,3,100.0,GCash,2,Completed
+TXN-00917,2025-02-05,Taguig,Mark Garcia,Kuya Dodong,Beard Trim,12,26,80.0,Cash,3,Completed
+TXN-00918,2025-12-11,Caloocan,Juan Torres,Kuya Boyet,Beard Trim,19,35,80.0,GCash,2,Completed
+TXN-00919,2025-04-24,Quezon City,Mark Cruz,Mang Toto,Beard Trim,20,7,80.0,Cash,1,Walk-out
+TXN-00920,2025-05-09,Pasig,Kuya Kim Garcia,Ate Ganda,Hair Color,84,12,450.0,Maya,4,Completed
+TXN-00921,2025-11-04,Taguig,Kuya Kim Reyes,Kuya Bong,Haircut,32,43,150.0,GCash,5,Completed
+TXN-00922,2025-12-15,Makati,Andrei Santos,Ate Ganda,Haircut,31,45,150.0,Maya,4,Completed
+TXN-00923,2025-01-11,Caloocan,Juan Dela Cruz,Kuya Dodong,Hair Color,80,26,450.0,Maya,2,Walk-out
+TXN-00924,2025-03-20,Marikina,Paolo Ramos,Mang Romy,Haircut + Shave,37,12,230.0,Cash,4,Walk-out
+TXN-00925,2025-11-01,Mandaluyong,Paolo Reyes,Kuya Boyet,Shave,24,26,100.0,Maya,1,Completed
+TXN-00926,2025-08-24,Mandaluyong,Miguel Mendoza,Mang Romy,Hair Color,73,2,450.0,GCash,4,Completed
+TXN-00927,2025-02-03,Quezon City,Lando Dela Cruz,Kuya Jojo,Kids Haircut,26,14,120.0,Cash,4,No Show
+TXN-00928,2025-11-12,Pasig,Paolo Reyes,Ate Claire,Kids Haircut,24,12,120.0,Maya,3,Completed
+TXN-00929,2025-01-20,Mandaluyong,Paolo Garcia,Kuya Jojo,Beard Trim,11,39,80.0,GCash,5,Walk-out
+TXN-00930,2025-09-30,Makati,Rex Rivera,Kuya Jojo,Shave,16,24,100.0,GCash,5,Walk-out
+TXN-00931,2025-01-28,Marikina,Carlo Dela Cruz,Kuya Bong,Kids Haircut,28,17,120.0,Maya,2,Completed
+TXN-00932,2025-07-01,Paranaque,Lando Torres,Kuya Jojo,Haircut + Shave,47,31,230.0,Cash,2,Completed
+TXN-00933,2025-08-08,Marikina,Gio Flores,Kuya Boyet,Haircut + Shave,45,20,230.0,Cash,1,Walk-out
+TXN-00934,2025-12-26,Makati,Renz Torres,Kuya Boyet,Hot Towel Shave,26,39,180.0,Cash,3,Completed
+TXN-00935,2025-05-03,Pasig,Jose Garcia,Mang Romy,Beard Trim,10,41,80.0,Cash,3,Completed
+TXN-00936,2025-01-06,Pasig,Renz Flores,Kuya Boyet,Shave,18,20,100.0,GCash,4,Completed
+TXN-00937,2025-04-30,Marikina,Mark Reyes,Ate Ganda,Kids Haircut,17,23,120.0,Cash,1,Completed
+TXN-00938,2025-09-14,Paranaque,Paolo Ramos,Kuya Boyet,Hair Color,80,21,450.0,Cash,1,No Show
+TXN-00939,2025-11-17,Paranaque,Kuya Kim Rivera,Ate Ganda,Haircut,27,9,150.0,Maya,3,Completed
+TXN-00940,2025-05-30,Mandaluyong,Renz Mendoza,Mang Romy,Haircut,25,6,150.0,Cash,4,Completed
+TXN-00941,2025-05-13,Mandaluyong,Paolo Flores,Mang Romy,Kids Haircut,15,34,120.0,Maya,5,Completed
+TXN-00942,2025-10-21,Mandaluyong,Renz Flores,Kuya Dodong,Shave,19,33,100.0,Maya,5,Completed
+TXN-00943,2025-08-16,Caloocan,Kuya Kim Dela Cruz,Kuya Bong,Beard Trim,17,43,80.0,Maya,3,Completed
+TXN-00944,2025-02-04,Marikina,Mark Flores,Kuya Jojo,Haircut + Shave,35,25,230.0,GCash,5,Completed
+TXN-00945,2025-06-16,Caloocan,Rex Rivera,Ate Ganda,Shave,21,29,100.0,Maya,4,No Show
+TXN-00946,2025-07-13,Paranaque,Paolo Flores,Ate Ganda,Hair Color,60,44,450.0,GCash,1,Completed
+TXN-00947,2025-08-09,Pasig,Miguel Ramos,Kuya Boyet,Kids Haircut,29,11,120.0,Cash,1,Completed
+TXN-00948,2025-05-07,Marikina,Tristan Ramos,Ate Ganda,Shave,25,5,100.0,Cash,1,Completed
+TXN-00949,2025-05-18,Quezon City,Renz Torres,Ate Ganda,Haircut,31,21,150.0,Cash,2,Completed
+TXN-00950,2025-04-21,Caloocan,Mark Torres,Ate Claire,Shave,16,13,100.0,GCash,4,Completed
+TXN-00951,2025-09-02,Mandaluyong,Arvin Cruz,Mang Romy,Shave,17,36,100.0,Maya,1,Completed
+TXN-00952,2025-02-14,Pasig,Tristan Flores,Mang Romy,Kids Haircut,22,44,120.0,Maya,2,Completed
+TXN-00953,2025-03-13,Pasig,Juan Dela Cruz,Mang Romy,Beard Trim,15,27,80.0,GCash,3,Completed
+TXN-00954,2025-02-04,Pasig,Juan Mendoza,Kuya Bong,Haircut,29,20,150.0,GCash,4,Walk-out
+TXN-00955,2025-12-28,Marikina,Arvin Reyes,Ate Claire,Haircut,32,7,150.0,Cash,4,Completed
+TXN-00956,2025-06-28,Quezon City,Tristan Mendoza,Kuya Bong,Hot Towel Shave,39,38,180.0,GCash,4,Completed
+TXN-00957,2025-05-12,Makati,Tristan Reyes,Kuya Dodong,Hot Towel Shave,33,20,180.0,GCash,4,Completed
+TXN-00958,2025-04-09,Marikina,Paolo Garcia,Kuya Bong,Haircut + Shave,54,10,230.0,Maya,1,Completed
+TXN-00959,2025-07-01,Quezon City,Carlo Ramos,Kuya Bong,Beard Trim,12,6,80.0,Maya,4,Completed
+TXN-00960,2025-11-07,Taguig,Rex Rivera,Kuya Bong,Haircut,29,1,150.0,Maya,1,No Show
+TXN-00961,2025-10-11,Pasig,Juan Santos,Ate Claire,Haircut,25,23,150.0,Maya,3,Completed
+TXN-00962,2025-08-28,Caloocan,Mark Santos,Mang Toto,Beard Trim,11,43,80.0,Maya,1,Walk-out
+TXN-00963,2025-01-19,Taguig,Miguel Reyes,Kuya Boyet,Shave,21,42,100.0,Cash,5,Completed
+TXN-00964,2025-02-20,Paranaque,Tristan Ramos,Ate Ganda,Hair Color,88,36,450.0,Maya,5,Completed
+TXN-00965,2025-01-17,Makati,Paolo Flores,Mang Romy,Hot Towel Shave,39,13,180.0,GCash,4,Completed
+TXN-00966,2025-01-14,Caloocan,Lando Santos,Mang Romy,Haircut + Shave,40,39,230.0,Cash,4,Completed
+TXN-00967,2025-12-19,Makati,Carlo Mendoza,Kuya Bong,Hot Towel Shave,37,40,180.0,GCash,5,No Show
+TXN-00968,2025-02-09,Mandaluyong,Jose Garcia,Ate Claire,Haircut + Shave,40,12,230.0,GCash,1,No Show
+TXN-00969,2025-06-02,Quezon City,Juan Santos,Mang Romy,Kids Haircut,17,36,120.0,GCash,4,Completed
+TXN-00970,2025-09-24,Makati,Jose Flores,Kuya Bong,Shave,15,5,100.0,Maya,2,Completed
+TXN-00971,2025-10-01,Paranaque,Mark Flores,Kuya Bong,Hot Towel Shave,32,10,180.0,Maya,2,No Show
+TXN-00972,2025-08-18,Makati,Noel Cruz,Kuya Boyet,Haircut,35,1,150.0,Maya,3,Completed
+TXN-00973,2025-02-04,Caloocan,Tristan Reyes,Kuya Boyet,Beard Trim,10,14,80.0,Cash,1,Completed
+TXN-00974,2025-01-18,Marikina,Renz Reyes,Mang Romy,Haircut + Shave,50,18,230.0,Cash,1,Walk-out
+TXN-00975,2025-08-16,Paranaque,Arvin Ramos,Ate Claire,Beard Trim,10,30,80.0,Cash,3,Completed
+TXN-00976,2025-12-12,Pasig,Kuya Kim Santos,Ate Ganda,Hair Color,82,14,450.0,GCash,4,Walk-out
+TXN-00977,2025-02-15,Quezon City,Lando Rivera,Kuya Bong,Shave,20,8,100.0,Cash,4,Walk-out
+TXN-00978,2025-09-24,Mandaluyong,Jose Reyes,Kuya Boyet,Hair Color,62,1,450.0,GCash,2,Completed
+TXN-00979,2025-09-26,Caloocan,Carlo Dela Cruz,Mang Romy,Kids Haircut,21,8,120.0,Maya,4,Completed
+TXN-00980,2025-04-11,Mandaluyong,Miguel Rivera,Kuya Boyet,Shave,19,22,100.0,GCash,2,Completed
+TXN-00981,2025-02-10,Quezon City,Juan Reyes,Kuya Dodong,Shave,24,0,100.0,Cash,1,Completed
+TXN-00982,2025-01-29,Quezon City,Arvin Reyes,Kuya Dodong,Haircut + Shave,47,37,230.0,Cash,3,Completed
+TXN-00983,2025-09-16,Makati,Kuya Kim Mendoza,Ate Claire,Haircut + Shave,50,27,230.0,GCash,5,Completed
+TXN-00984,2025-08-28,Mandaluyong,Paolo Torres,Mang Romy,Haircut + Shave,49,32,230.0,GCash,2,Completed
+TXN-00985,2025-03-06,Taguig,Gio Ramos,Mang Romy,Haircut,29,25,150.0,GCash,1,Walk-out
+TXN-00986,2025-04-15,Taguig,Miguel Ramos,Mang Toto,Hot Towel Shave,39,36,180.0,Maya,2,Completed
+TXN-00987,2025-03-10,Pasig,Andrei Ramos,Kuya Boyet,Haircut + Shave,50,4,230.0,Maya,3,Completed
+TXN-00988,2025-05-19,Paranaque,Paolo Torres,Kuya Jojo,Hair Color,73,39,450.0,Cash,5,Walk-out
+TXN-00989,2025-11-07,Mandaluyong,Noel Ramos,Kuya Bong,Haircut,26,32,150.0,Cash,1,Completed
+TXN-00990,2025-10-04,Mandaluyong,Paolo Torres,Mang Romy,Shave,25,31,100.0,Maya,2,Completed
+TXN-00991,2025-07-19,Mandaluyong,Arvin Cruz,Kuya Bong,Haircut,31,17,150.0,Maya,2,Completed
+TXN-00992,2025-11-14,Paranaque,Lando Flores,Kuya Boyet,Hair Color,81,9,450.0,Cash,2,Completed
+TXN-00993,2025-06-10,Quezon City,Rex Ramos,Kuya Dodong,Haircut,23,34,150.0,Maya,5,Completed
+TXN-00994,2025-10-07,Makati,Noel Reyes,Kuya Dodong,Haircut,23,7,150.0,Cash,2,Completed
+TXN-00995,2025-06-10,Taguig,Carlo Reyes,Kuya Jojo,Beard Trim,10,6,80.0,Maya,3,Completed
+TXN-00996,2025-11-07,Caloocan,Juan Rivera,Ate Claire,Hot Towel Shave,33,26,180.0,Maya,2,Walk-out
+TXN-00997,2025-09-02,Caloocan,Rex Ramos,Ate Ganda,Beard Trim,17,11,80.0,Cash,2,Completed
+TXN-00998,2025-02-28,Pasig,Kuya Kim Flores,Mang Romy,Beard Trim,19,12,80.0,GCash,4,Completed
+TXN-00999,2025-02-02,Quezon City,Noel Rivera,Mang Romy,Haircut,32,0,150.0,Maya,1,Walk-out
+TXN-01000,2025-05-02,Marikina,Tristan Dela Cruz,Ate Claire,Beard Trim,20,25,80.0,GCash,1,Completed
